@@ -1,0 +1,7 @@
+file	address	date	sha256	note
+package/cf_report_DWAS_input.csv	https://doi.org/10.3886/E114436V1	2026-12-02	25c2efa2eca83f558453581400340a83f7e5c5f7d251d1faa000790ed8374017	authors package on openICPSR; needs a free sign-in
+package/cf_report_DWAS_physical_input.csv	https://doi.org/10.3886/E114436V1	2026-12-02	d2cea05ca906c334f06ceef2daa53a91114fb2712ddaaa4b392384ac698b4fa4	authors package on openICPSR; needs a free sign-in
+package/cfProcessor_AEAPnP.py	https://doi.org/10.3886/E114436V1	2026-12-02	0c17e36d1cd14f9938d5c0b07148e0ba411e941a3eed816d9c2dc2ad4a7b314e	authors package on openICPSR; needs a free sign-in
+onet/db_22_1_text.zip	https://www.onetcenter.org/dl_files/database/db_22_1_text.zip	2026-12-25	e33031357e4cc21348703b2b95902aaf04b8c8c49357390c66855d57c63e3f9a	release used
+onet/db_21_3_text.zip	https://www.onetcenter.org/dl_files/database/db_21_3_text.zip	2026-12-25	727b65c5490abbe01307afb8ccbfab5afccfd76fadcdab93f03be4fce31db9bf	only for a test that must fail
+bls/national_M2016_dl.xlsx	https://www.bls.gov/oes/special-requests/oesm16nat.zip	2026-12-25	6b5fccf8713c56dc9d93176906c73598511250f0eca93a11bfc38614a315ab3a	May 2016 national table, BLS Occupational Employment Statistics; inside oesm16nat.zip (sha256 af505efc7af5b66aeb642ab8bd4814dc43dde6fe557aff9bb2f957b16199813c); downloaded by a person in a browser, the site refuses scripts

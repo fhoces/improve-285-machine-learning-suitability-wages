@@ -1,0 +1,965 @@
+O*NET-SOC Code	Title	SML	sdSML	sd_task_scores	n_tasks
+31-9011.00	Massage Therapists	2.780475	0.701382	0.391978	11
+19-1011.00	Animal Scientists	3.086691	0.727825	0.379791	7
+19-3091.02	Archeologists	3.110035	0.798023	0.607996	14
+27-3012.00	Public Address System and Other Announcers	3.133916	0.880942	0.63292	16
+47-2161.00	Plasterers and Stucco Masons	3.142958	0.544611	0.28978	15
+27-2031.00	Dancers	3.145001	0.565358	0.197553	12
+51-3023.00	Slaughterers and Meat Packers	3.145239	0.487185	0.213003	15
+45-4022.00	Logging Equipment Operators	3.148229	0.582723	0.389237	9
+47-2022.00	Stonemasons	3.177117	0.516594	0.211527	17
+53-7041.00	Hoist and Winch Operators	3.180051	0.527858	0.244811	12
+47-2021.00	Brickmasons and Blockmasons	3.193384	0.582136	0.256468	14
+31-2021.00	Physical Therapist Assistants	3.200002	0.577952	0.318516	18
+39-2011.00	Animal Trainers	3.202897	0.493478	0.279354	17
+47-4091.00	Segmental Pavers	3.20619	0.507996	0.252464	12
+27-2021.00	Athletes and Sports Competitors	3.212524	0.517537	0.210768	8
+19-3093.00	Historians	3.223094	0.690974	0.506036	15
+53-7031.00	Dredge Operators	3.22571	0.309448	0.075725	5
+47-2043.00	Floor Sanders and Finishers	3.225968	0.524022	0.261438	6
+47-2072.00	Pile-Driver Operators	3.226576	0.508074	0.166412	5
+19-1041.00	Epidemiologists	3.230265	0.765793	0.384401	13
+47-4061.00	Rail-Track Laying and Maintenance Equipment Operators	3.232649	0.559765	0.178977	26
+51-2093.00	Timing Device Assemblers and Adjusters	3.23641	0.621488	0.353536	17
+47-1011.03	Solar Energy Installation Managers	3.237971	0.631619	0.153574	13
+49-3093.00	Tire Repairers and Changers	3.238729	0.604117	0.239693	26
+29-9011.00	Occupational Health and Safety Specialists	3.24552	0.531683	0.169746	16
+33-2011.01	Municipal Firefighters	3.24861	0.671899	0.289658	25
+31-2011.00	Occupational Therapy Assistants	3.251618	0.629825	0.262551	22
+39-3021.00	Motion Picture Projectionists	3.255504	0.460235	0.224695	21
+27-3011.00	Radio and Television Announcers	3.255573	0.789102	0.515787	24
+39-5091.00	Makeup Artists, Theatrical and Performance	3.258095	0.549703	0.221356	20
+17-3024.01	Robotics Technicians	3.259709	0.551322	0.164072	21
+17-3031.01	Surveying Technicians	3.261429	0.668176	0.303645	18
+29-1125.00	Recreational Therapists	3.261842	0.503309	0.152701	11
+29-1022.00	Oral and Maxillofacial Surgeons	3.263548	0.753909	0.452456	14
+53-7033.00	Loading Machine Operators, Underground Mining	3.266624	0.503423	0.183194	15
+27-2022.00	Coaches and Scouts	3.272073	0.660198	0.321728	25
+53-5021.02	Mates- Ship, Boat, and Barge	3.272284	0.602696	0.252727	10
+47-4099.03	Weatherization Installers and Technicians	3.273594	0.566322	0.236431	18
+47-2051.00	Cement Masons and Concrete Finishers	3.276555	0.5193	0.178697	26
+27-2042.01	Singers	3.277525	0.607335	0.286384	13
+31-9099.01	Speech-Language Pathology Assistants	3.279337	0.678475	0.339135	10
+51-9197.00	Tire Builders	3.280287	0.586799	0.333318	20
+51-9023.00	Mixing and Blending Machine Setters, Operators, and Tenders	3.28287	0.558403	0.275023	19
+51-6021.00	Pressers, Textile, Garment, and Related Materials	3.28551	0.548574	0.352149	27
+49-9031.00	Home Appliance Repairers	3.285554	0.525688	0.210871	30
+49-3043.00	Rail Car Repairers	3.285559	0.568388	0.256799	20
+47-3012.00	Helpers--Carpenters	3.287376	0.482585	0.179001	17
+27-1022.00	Fashion Designers	3.288715	0.681361	0.348199	18
+11-9199.09	Wind Energy Operations Managers	3.28882	0.665088	0.345943	16
+49-9081.00	Wind Turbine Service Technicians	3.291465	0.572654	0.302016	12
+13-1199.04	Business Continuity Planners	3.293456	0.657315	0.337292	19
+27-2042.02	Musicians, Instrumental	3.295441	0.679277	0.314668	15
+23-1021.00	Administrative Law Judges, Adjudicators, and Hearing Officers	3.295614	0.671977	0.395578	13
+49-9043.00	Maintenance Workers, Machinery	3.295883	0.54519	0.254524	17
+47-2141.00	Painters, Construction and Maintenance	3.29873	0.631088	0.314903	17
+49-3023.01	Automotive Master Mechanics	3.299123	0.525778	0.233841	24
+47-2142.00	Paperhangers	3.300454	0.555422	0.311001	19
+17-2041.00	Chemical Engineers	3.301207	0.621384	0.196685	12
+29-2053.00	Psychiatric Technicians	3.301566	0.530846	0.166666	16
+13-1111.00	Management Analysts	3.301831	0.634885	0.310885	9
+17-1022.01	Geodetic Surveyors	3.301978	0.611146	0.213481	16
+33-2021.02	Fire Investigators	3.30348	0.668409	0.362397	13
+29-1122.00	Occupational Therapists	3.303651	0.545977	0.234954	16
+49-3031.00	Bus and Truck Mechanics and Diesel Engine Specialists	3.303985	0.539603	0.231934	23
+53-7064.00	Packers and Packagers, Hand	3.304251	0.514152	0.187099	11
+29-1125.02	Music Therapists	3.304552	0.59344	0.243861	29
+49-3052.00	Motorcycle Mechanics	3.305144	0.403289	0.193255	12
+19-3092.00	Geographers	3.306057	0.734873	0.500154	11
+51-4021.00	Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic	3.307599	0.643617	0.242218	16
+49-9045.00	Refractory Materials Repairers, Except Brickmasons	3.308917	0.56955	0.29506	15
+47-5013.00	Service Unit Operators, Oil, Gas, and Mining	3.308998	0.597808	0.248004	19
+47-2151.00	Pipelayers	3.309582	0.547843	0.213576	13
+17-2121.02	Marine Architects	3.310363	0.636831	0.119326	7
+53-7071.00	Gas Compressor and Gas Pumping Station Operators	3.311631	0.502668	0.173732	13
+13-2061.00	Financial Examiners	3.3118	0.771362	0.374214	16
+53-7062.00	Laborers and Freight, Stock, and Material Movers, Hand	3.313759	0.627211	0.278335	20
+53-7051.00	Industrial Truck and Tractor Operators	3.313887	0.540206	0.177515	10
+25-4012.00	Curators	3.31668	0.644538	0.360944	13
+49-2092.00	Electric Motor, Power Tool, and Related Repairers	3.316716	0.628922	0.313133	37
+47-2044.00	Tile and Marble Setters	3.31724	0.49816	0.233949	25
+27-2011.00	Actors	3.317435	0.576	0.358849	19
+51-6011.00	Laundry and Dry-Cleaning Workers	3.318119	0.558944	0.365531	30
+31-1013.00	Psychiatric Aides	3.319251	0.548978	0.264655	15
+47-4099.02	Solar Thermal Installers and Technicians	3.32034	0.499618	0.165406	21
+53-7073.00	Wellhead Pumpers	3.322085	0.533765	0.178039	10
+27-2023.00	Umpires, Referees, and Other Sports Officials	3.322352	0.392608	0.189389	12
+51-3022.00	Meat, Poultry, and Fish Cutters and Trimmers	3.323225	0.459998	0.166919	13
+29-2021.00	Dental Hygienists	3.324275	0.593881	0.290716	16
+33-9031.00	Gaming Surveillance Officers and Gaming Investigators	3.324676	0.404712	0.078441	4
+21-1015.00	Rehabilitation Counselors	3.327686	0.654205	0.298185	15
+31-1011.00	Home Health Aides	3.329477	0.665587	0.380887	15
+19-1042.00	Medical Scientists, Except Epidemiologists	3.329803	0.678943	0.366258	11
+11-3011.00	Administrative Services Managers	3.330145	0.643793	0.257242	13
+23-1022.00	Arbitrators, Mediators, and Conciliators	3.331005	0.655354	0.369248	19
+39-5012.00	Hairdressers, Hairstylists, and Cosmetologists	3.332348	0.600881	0.22563	22
+49-3011.00	Aircraft Mechanics and Service Technicians	3.332598	0.591718	0.246169	36
+47-2081.00	Drywall and Ceiling Tile Installers	3.333303	0.59303	0.276672	26
+13-1051.00	Cost Estimators	3.334234	0.535033	0.243263	13
+49-9063.00	Musical Instrument Repairers and Tuners	3.334332	0.634404	0.276309	37
+31-2022.00	Physical Therapist Aides	3.334701	0.652202	0.344772	19
+37-3013.00	Tree Trimmers and Pruners	3.334728	0.566821	0.279816	25
+49-2011.00	Computer, Automated Teller, and Office Machine Repairers	3.337023	0.553444	0.17617	25
+47-2071.00	Paving, Surfacing, and Tamping Equipment Operators	3.337766	0.517032	0.25921	20
+13-1041.07	Regulatory Affairs Specialists	3.337959	0.706819	0.360651	25
+43-4111.00	Interviewers, Except Eligibility and Loan	3.338915	0.714355	0.440541	15
+53-4031.00	Railroad Conductors and Yardmasters	3.339061	0.619484	0.311606	22
+47-2053.00	Terrazzo Workers and Finishers	3.339112	0.510426	0.234698	25
+35-9031.00	Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop	3.339551	0.66716	0.260186	22
+45-4021.00	Fallers	3.339755	0.569339	0.292461	18
+29-2033.00	Nuclear Medicine Technologists	3.339914	0.575015	0.247724	17
+19-1012.00	Food Scientists and Technologists	3.340219	0.694979	0.332774	11
+51-8099.03	Biomass Plant Technicians	3.34304	0.467036	0.242795	16
+53-7111.00	Mine Shuttle Car Operators	3.343287	0.536746	0.202757	12
+27-2032.00	Choreographers	3.34359	0.712771	0.279435	18
+53-4013.00	Rail Yard Engineers, Dinkey Operators, and Hostlers	3.34418	0.575271	0.23063	25
+13-1041.04	Government Property Inspectors and Investigators	3.344923	0.700514	0.354362	14
+29-2091.00	Orthotists and Prosthetists	3.34681	0.510487	0.296149	15
+17-2081.00	Environmental Engineers	3.346905	0.60757	0.225054	27
+45-1011.06	First-Line Supervisors of Aquacultural Workers	3.347168	0.675023	0.326436	15
+35-1011.00	Chefs and Head Cooks	3.348257	0.690402	0.346352	20
+27-4014.00	Sound Engineering Technicians	3.348392	0.606167	0.330284	13
+19-4099.02	Precision Agriculture Technicians	3.349803	0.544874	0.160047	19
+39-9031.00	Fitness Trainers and Aerobics Instructors	3.351504	0.633719	0.226564	21
+17-3022.00	Civil Engineering Technicians	3.351711	0.58188	0.252173	14
+49-9096.00	Riggers	3.351713	0.564486	0.323526	13
+49-3022.00	Automotive Glass Installers and Repairers	3.352108	0.617097	0.24235	16
+17-1012.00	Landscape Architects	3.352259	0.6844	0.272901	19
+35-2014.00	Cooks, Restaurant	3.352641	0.619729	0.251336	20
+29-1062.00	Family and General Practitioners	3.353117	0.582198	0.25585	15
+53-5022.00	Motorboat Operators	3.353179	0.562467	0.299228	15
+51-7021.00	Furniture Finishers	3.353846	0.596535	0.13011	19
+49-9092.00	Commercial Divers	3.354359	0.518508	0.240319	19
+39-5093.00	Shampooers	3.354413	0.644602	0.198831	4
+25-1125.00	History Teachers, Postsecondary	3.354592	0.684195	0.378483	25
+25-1126.00	Philosophy and Religion Teachers, Postsecondary	3.355009	0.684802	0.36895	23
+35-2012.00	Cooks, Institution and Cafeteria	3.355197	0.655639	0.284782	15
+19-1031.02	Range Managers	3.355671	0.699235	0.391227	16
+49-9041.00	Industrial Machinery Mechanics	3.355816	0.505053	0.212202	14
+29-2041.00	Emergency Medical Technicians and Paramedics	3.356155	0.544911	0.173485	14
+29-1065.00	Pediatricians, General	3.356238	0.569355	0.288071	16
+35-2013.00	Cooks, Private Household	3.357343	0.749332	0.238068	11
+47-2082.00	Tapers	3.357457	0.505729	0.240015	15
+25-1011.00	Business Teachers, Postsecondary	3.357643	0.634362	0.354901	23
+51-9199.01	Recycling and Reclamation Workers	3.358258	0.485953	0.204163	16
+49-9091.00	Coin, Vending, and Amusement Machine Servicers and Repairers	3.359499	0.561094	0.16558	19
+43-4041.02	Credit Checkers	3.360797	0.652827	0.344081	7
+49-3023.02	Automotive Specialty Technicians	3.360981	0.465037	0.207068	23
+33-3051.03	Sheriffs and Deputy Sheriffs	3.361115	0.606118	0.281597	14
+47-5041.00	Continuous Mining Machine Operators	3.361743	0.612395	0.220926	15
+25-1051.00	Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary	3.361832	0.672047	0.37945	26
+29-1123.00	Physical Therapists	3.363059	0.486868	0.226743	23
+19-1031.03	Park Naturalists	3.363735	0.609836	0.403737	11
+19-1013.00	Soil and Plant Scientists	3.364016	0.650309	0.276052	27
+31-9091.00	Dental Assistants	3.364162	0.514742	0.25638	16
+49-3042.00	Mobile Heavy Equipment Mechanics, Except Engines	3.36473	0.546006	0.249956	20
+29-1064.00	Obstetricians and Gynecologists	3.364985	0.621634	0.291363	15
+11-9199.08	Loss Prevention Managers	3.366011	0.659531	0.362293	26
+53-7021.00	Crane and Tower Operators	3.366143	0.546963	0.245978	10
+47-1011.00	First-Line Supervisors of Construction Trades and Extraction Workers	3.366982	0.700229	0.281922	15
+29-9012.00	Occupational Health and Safety Technicians	3.367521	0.559682	0.190792	24
+47-4071.00	Septic Tank Servicers and Sewer Pipe Cleaners	3.367572	0.623288	0.211388	21
+11-9131.00	Postmasters and Mail Superintendents	3.368517	0.548507	0.22936	13
+29-1199.01	Acupuncturists	3.368632	0.655777	0.15512	18
+19-2012.00	Physicists	3.369583	0.654055	0.282636	10
+25-1031.00	Architecture Teachers, Postsecondary	3.369882	0.689375	0.386618	22
+17-3029.09	Manufacturing Production Technicians	3.370123	0.621708	0.252484	30
+15-1151.00	Computer User Support Specialists	3.370189	0.518371	0.203871	15
+29-1125.01	Art Therapists	3.370674	0.601255	0.290183	21
+27-1021.00	Commercial and Industrial Designers	3.370765	0.635578	0.264486	14
+49-2097.00	Electronic Home Entertainment Equipment Installers and Repairers	3.371124	0.501976	0.191986	11
+49-3051.00	Motorboat Mechanics and Service Technicians	3.371342	0.508553	0.232865	13
+33-3041.00	Parking Enforcement Workers	3.371746	0.535395	0.251254	17
+29-1023.00	Orthodontists	3.371829	0.577341	0.262489	10
+45-2021.00	Animal Breeders	3.371991	0.596004	0.168919	20
+53-4021.00	Railroad Brake, Signal, and Switch Operators	3.373048	0.535912	0.218412	20
+17-2199.10	Wind Energy Engineers	3.3738	0.665416	0.305615	16
+33-2011.02	Forest Firefighters	3.374356	0.544955	0.230131	20
+37-2012.00	Maids and Housekeeping Cleaners	3.374625	0.561498	0.269298	21
+25-1062.00	Area, Ethnic, and Cultural Studies Teachers, Postsecondary	3.374783	0.679691	0.378901	23
+25-1123.00	English Language and Literature Teachers, Postsecondary	3.375843	0.698351	0.396235	30
+37-2011.00	Janitors and Cleaners, Except Maids and Housekeeping Cleaners	3.376025	0.653567	0.216677	23
+47-3014.00	Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons	3.376046	0.571432	0.286228	10
+51-9193.00	Cooling and Freezing Equipment Operators and Tenders	3.376862	0.538644	0.246097	18
+51-2092.00	Team Assemblers	3.376893	0.56668	0.267392	10
+47-2031.02	Rough Carpenters	3.377215	0.586086	0.304999	15
+17-3025.00	Environmental Engineering Technicians	3.377751	0.629539	0.26507	25
+19-1029.03	Geneticists	3.377759	0.57414	0.258571	24
+27-4013.00	Radio Operators	3.37784	0.499805	0.351562	13
+53-7063.00	Machine Feeders and Offbearers	3.377977	0.544842	0.279112	12
+29-1069.09	Preventive Medicine Physicians	3.378126	0.583671	0.274453	13
+31-2012.00	Occupational Therapy Aides	3.378521	0.59818	0.256011	14
+11-9081.00	Lodging Managers	3.379042	0.59755	0.324449	23
+25-9031.00	Instructional Coordinators	3.379458	0.703368	0.359674	19
+53-6061.00	Transportation Attendants, Except Flight Attendants	3.379551	0.648558	0.285164	13
+25-1043.00	Forestry and Conservation Science Teachers, Postsecondary	3.37991	0.67852	0.379027	25
+25-4031.00	Library Technicians	3.381634	0.698267	0.329731	30
+33-9092.00	Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers	3.381697	0.583528	0.251487	12
+19-4093.00	Forest and Conservation Technicians	3.382494	0.665684	0.22452	17
+47-5011.00	Derrick Operators, Oil and Gas	3.382802	0.57746	0.256877	15
+53-2022.00	Airfield Operations Specialists	3.382875	0.568706	0.152148	22
+47-2121.00	Glaziers	3.382887	0.634238	0.284514	27
+53-7011.00	Conveyor Operators and Tenders	3.383289	0.505197	0.215039	22
+33-2022.00	Forest Fire Inspectors and Prevention Specialists	3.383609	0.652514	0.405621	14
+47-5012.00	Rotary Drill Operators, Oil and Gas	3.383676	0.614529	0.259783	22
+53-5031.00	Ship Engineers	3.384316	0.57236	0.221326	16
+47-2042.00	Floor Layers, Except Carpet, Wood, and Hard Tiles	3.38469	0.539553	0.288895	13
+29-1069.10	Radiologists	3.385606	0.617799	0.314563	27
+45-2092.02	Farmworkers and Laborers, Crop	3.385866	0.590322	0.2009	13
+15-1132.00	Software Developers, Applications	3.386087	0.538795	0.203503	15
+51-6093.00	Upholsterers	3.386437	0.53567	0.203388	20
+49-2021.00	Radio, Cellular, and Tower Equipment Installers and Repairers	3.386934	0.573182	0.255976	19
+47-5071.00	Roustabouts, Oil and Gas	3.387631	0.518459	0.232884	13
+49-9064.00	Watch Repairers	3.388006	0.552689	0.279211	13
+25-1021.00	Computer Science Teachers, Postsecondary	3.388024	0.654443	0.336528	25
+25-1082.00	Library Science Teachers, Postsecondary	3.388075	0.67356	0.386757	24
+29-1071.01	Anesthesiologist Assistants	3.388566	0.598631	0.233324	16
+29-1069.06	Ophthalmologists	3.388581	0.63417	0.38742	18
+13-2011.02	Auditors	3.388922	0.530984	0.224152	20
+53-3021.00	Bus Drivers, Transit and Intercity	3.389292	0.610027	0.256227	13
+25-1124.00	Foreign Language and Literature Teachers, Postsecondary	3.389757	0.691094	0.388354	24
+49-2022.00	Telecommunications Equipment Installers and Repairers, Except Line Installers	3.38978	0.623697	0.219229	37
+29-1011.00	Chiropractors	3.3901	0.533532	0.250377	11
+53-6031.00	Automotive and Watercraft Service Attendants	3.390518	0.623818	0.251174	14
+53-7061.00	Cleaners of Vehicles and Equipment	3.390557	0.561026	0.233235	18
+29-1128.00	Exercise Physiologists	3.391237	0.581408	0.258034	23
+25-4011.00	Archivists	3.391259	0.651438	0.32794	12
+11-3111.00	Compensation and Benefits Managers	3.391636	0.630218	0.40348	24
+49-9099.01	Geothermal Technicians	3.391944	0.559895	0.194997	23
+13-2031.00	Budget Analysts	3.392452	0.595517	0.271155	13
+29-2071.00	Medical Records and Health Information Technicians	3.39286	0.580728	0.271587	15
+47-5031.00	Explosives Workers, Ordnance Handling Experts, and Blasters	3.393566	0.517452	0.16193	26
+39-5094.00	Skincare Specialists	3.393771	0.612408	0.214797	14
+29-1141.04	Clinical Nurse Specialists	3.394137	0.598105	0.281881	25
+29-1141.02	Advanced Practice Psychiatric Nurses	3.395247	0.641325	0.359987	23
+29-1069.02	Dermatologists	3.39532	0.663893	0.419765	19
+29-1199.04	Naturopathic Physicians	3.39533	0.642299	0.385664	20
+25-1022.00	Mathematical Science Teachers, Postsecondary	3.39534	0.673607	0.363623	22
+19-4051.02	Nuclear Monitoring Technicians	3.396174	0.582492	0.26142	17
+47-2152.02	Plumbers	3.396857	0.676983	0.310469	22
+29-2081.00	Opticians, Dispensing	3.396874	0.617871	0.410823	18
+19-3091.01	Anthropologists	3.397148	0.729546	0.404956	22
+13-1032.00	Insurance Appraisers, Auto Damage	3.39718	0.455381	0.277292	5
+49-9012.00	Control and Valve Installers and Repairers, Except Mechanical Door	3.397693	0.589593	0.244033	37
+53-3041.00	Taxi Drivers and Chauffeurs	3.39812	0.642549	0.272278	20
+29-1127.00	Speech-Language Pathologists	3.398348	0.511734	0.206875	19
+13-1199.02	Security Management Specialists	3.398464	0.708645	0.35562	20
+27-1025.00	Interior Designers	3.39853	0.598676	0.237635	13
+29-9092.00	Genetic Counselors	3.398648	0.557374	0.26019	18
+11-9013.02	Farm and Ranch Managers	3.398737	0.584462	0.255218	25
+51-9032.00	Cutting and Slicing Machine Setters, Operators, and Tenders	3.398911	0.515464	0.218818	28
+25-1053.00	Environmental Science Teachers, Postsecondary	3.399095	0.669168	0.367487	24
+47-4011.00	Construction and Building Inspectors	3.399187	0.551001	0.186524	19
+47-2181.00	Roofers	3.399315	0.542264	0.210171	28
+33-1021.02	Forest Fire Fighting and Prevention Supervisors	3.399495	0.598425	0.331014	24
+29-9099.01	Midwives	3.399832	0.599204	0.265133	33
+21-1092.00	Probation Officers and Correctional Treatment Specialists	3.399977	0.72467	0.3484	19
+35-2021.00	Food Preparation Workers	3.400087	0.580307	0.220625	29
+27-1027.00	Set and Exhibit Designers	3.400496	0.719389	0.320392	26
+39-5092.00	Manicurists and Pedicurists	3.400536	0.469474	0.109404	18
+19-1029.02	Molecular and Cellular Biologists	3.400959	0.717787	0.348226	20
+25-1081.00	Education Teachers, Postsecondary	3.401723	0.650971	0.377382	23
+49-9061.00	Camera and Photographic Equipment Repairers	3.401905	0.582354	0.223852	15
+47-4021.00	Elevator Installers and Repairers	3.402002	0.56167	0.260532	20
+19-1031.01	Soil and Water Conservationists	3.402238	0.632857	0.316285	29
+51-8092.00	Gas Plant Operators	3.402285	0.523478	0.229631	19
+45-2093.00	Farmworkers, Farm, Ranch, and Aquacultural Animals	3.402325	0.659837	0.232633	21
+11-3051.06	Hydroelectric Production Managers	3.402561	0.627159	0.303538	19
+35-2011.00	Cooks, Fast Food	3.402658	0.589014	0.186139	19
+49-3092.00	Recreational Vehicle Service Technicians	3.402805	0.670236	0.360226	17
+13-2052.00	Personal Financial Advisors	3.40285	0.700881	0.383829	21
+45-3021.00	Hunters and Trappers	3.402926	0.642077	0.288921	18
+51-9121.00	Coating, Painting, and Spraying Machine Setters, Operators, and Tenders	3.402976	0.529507	0.179912	24
+45-4023.00	Log Graders and Scalers	3.403476	0.580171	0.25363	12
+45-2041.00	Graders and Sorters, Agricultural Products	3.40361	0.513037	0.189759	6
+17-3029.06	Manufacturing Engineering Technologists	3.403718	0.643671	0.294154	28
+51-1011.00	First-Line Supervisors of Production and Operating Workers	3.403775	0.581909	0.33488	16
+49-2094.00	Electrical and Electronics Repairers, Commercial and Industrial Equipment	3.403914	0.606575	0.263106	18
+53-1011.00	Aircraft Cargo Handling Supervisors	3.403964	0.509137	0.14706	6
+25-1112.00	Law Teachers, Postsecondary	3.404759	0.65018	0.362157	23
+25-1032.00	Engineering Teachers, Postsecondary	3.404776	0.670283	0.364024	23
+35-2015.00	Cooks, Short Order	3.404884	0.526604	0.16413	11
+53-3032.00	Heavy and Tractor-Trailer Truck Drivers	3.405051	0.676119	0.315079	29
+25-1054.00	Physics Teachers, Postsecondary	3.405148	0.669706	0.361187	23
+49-9098.00	Helpers--Installation, Maintenance, and Repair Workers	3.405399	0.556659	0.294922	15
+47-3015.00	Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters	3.405514	0.445771	0.166943	14
+53-6041.00	Traffic Technicians	3.406266	0.555597	0.289282	14
+25-1061.00	Anthropology and Archeology Teachers, Postsecondary	3.406303	0.662896	0.372498	24
+17-2199.01	Biochemical Engineers	3.406906	0.609195	0.312241	35
+29-1069.05	Nuclear Medicine Physicians	3.407	0.622691	0.317612	26
+33-3051.01	Police Patrol Officers	3.407277	0.582273	0.296663	19
+25-1071.00	Health Specialties Teachers, Postsecondary	3.407358	0.666547	0.362277	23
+23-1023.00	Judges, Magistrate Judges, and Magistrates	3.407473	0.620718	0.354417	18
+25-1193.00	Recreation and Fitness Studies Teachers, Postsecondary	3.407482	0.678541	0.357731	23
+49-9095.00	Manufactured Building and Mobile Home Installers	3.407672	0.588704	0.315527	13
+25-1064.00	Geography Teachers, Postsecondary	3.408559	0.666205	0.357172	24
+49-3053.00	Outdoor Power Equipment and Other Small Engine Mechanics	3.409155	0.482292	0.212937	13
+29-1067.00	Surgeons	3.409189	0.571508	0.268659	13
+31-9099.02	Endoscopy Technicians	3.409911	0.515089	0.230949	12
+17-2051.00	Civil Engineers	3.409974	0.606639	0.274064	17
+17-3029.02	Electrical Engineering Technologists	3.410023	0.54262	0.148793	12
+41-1011.00	First-Line Supervisors of Retail Sales Workers	3.410071	0.537423	0.203188	20
+19-2011.00	Astronomers	3.410427	0.630849	0.27271	8
+29-1031.00	Dietitians and Nutritionists	3.410821	0.584345	0.249222	21
+17-2199.04	Manufacturing Engineers	3.410875	0.621887	0.265897	24
+51-9122.00	Painters, Transportation Equipment	3.410903	0.573764	0.193801	25
+11-9061.00	Funeral Service Managers	3.410993	0.664526	0.318491	20
+13-1031.01	Claims Examiners, Property and Casualty Insurance	3.411013	0.607764	0.227932	14
+17-3024.00	Electro-Mechanical Technicians	3.411761	0.524167	0.166097	12
+45-2092.01	Nursery Workers	3.412075	0.580052	0.254341	21
+29-1081.00	Podiatrists	3.412251	0.605759	0.329573	11
+35-3041.00	Food Servers, Nonrestaurant	3.412289	0.601368	0.298253	13
+13-1011.00	Agents and Business Managers of Artists, Performers, and Athletes	3.412754	0.612286	0.296751	13
+47-2152.01	Pipe Fitters and Steamfitters	3.412858	0.54837	0.211523	19
+53-1021.01	Recycling Coordinators	3.413233	0.562238	0.206107	21
+25-1065.00	Political Science Teachers, Postsecondary	3.413383	0.665672	0.372411	22
+41-9041.00	Telemarketers	3.413607	0.731992	0.347034	11
+15-1121.01	Informatics Nurse Specialists	3.413713	0.53577	0.24277	16
+25-1111.00	Criminal Justice and Law Enforcement Teachers, Postsecondary	3.413889	0.660875	0.372258	22
+25-9011.00	Audio-Visual and Multimedia Collections Specialists	3.413892	0.616326	0.282528	14
+53-7121.00	Tank Car, Truck, and Ship Loaders	3.413943	0.578995	0.281375	19
+47-2031.01	Construction Carpenters	3.414145	0.59954	0.299486	22
+19-2041.02	Environmental Restoration Planners	3.414251	0.657381	0.314223	22
+51-4023.00	Rolling Machine Setters, Operators, and Tenders, Metal and Plastic	3.41442	0.534846	0.180494	19
+33-3021.01	Police Detectives	3.414595	0.580633	0.328985	28
+11-9121.02	Water Resource Specialists	3.414744	0.62014	0.271527	21
+13-1121.00	Meeting, Convention, and Event Planners	3.415082	0.593421	0.266088	21
+11-3051.02	Geothermal Production Managers	3.415086	0.586806	0.305624	16
+25-1063.00	Economics Teachers, Postsecondary	3.415108	0.667846	0.375396	22
+11-9141.00	Property, Real Estate, and Community Association Managers	3.415209	0.636498	0.300417	26
+19-2031.00	Chemists	3.415536	0.624691	0.252045	12
+33-1011.00	First-Line Supervisors of Correctional Officers	3.416033	0.598294	0.296799	21
+49-3021.00	Automotive Body and Related Repairers	3.41611	0.631932	0.350355	22
+25-1192.00	Home Economics Teachers, Postsecondary	3.416663	0.664554	0.372723	22
+19-2021.00	Atmospheric and Space Scientists	3.416781	0.5865	0.278532	22
+37-3011.00	Landscaping and Groundskeeping Workers	3.417272	0.65486	0.230953	24
+33-9021.00	Private Detectives and Investigators	3.417396	0.622097	0.268548	16
+51-2022.00	Electrical and Electronic Equipment Assemblers	3.417949	0.513916	0.208323	16
+25-1122.00	Communications Teachers, Postsecondary	3.418107	0.662385	0.373117	22
+53-7072.00	Pump Operators, Except Wellhead Pumpers	3.419413	0.485507	0.208453	13
+25-1121.00	Art, Drama, and Music Teachers, Postsecondary	3.419735	0.719349	0.415236	26
+33-3011.00	Bailiffs	3.420012	0.457491	0.174604	12
+25-1042.00	Biological Science Teachers, Postsecondary	3.420148	0.673035	0.374508	26
+47-2073.00	Operating Engineers and Other Construction Equipment Operators	3.420186	0.583495	0.220595	28
+11-3061.00	Purchasing Managers	3.420646	0.623543	0.316119	16
+29-1061.00	Anesthesiologists	3.420993	0.588666	0.257435	18
+49-9044.00	Millwrights	3.421204	0.577637	0.301363	22
+29-1122.01	Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists	3.421232	0.587058	0.266643	20
+25-1041.00	Agricultural Sciences Teachers, Postsecondary	3.421309	0.667923	0.363814	23
+27-4032.00	Film and Video Editors	3.421599	0.626924	0.351279	21
+29-1069.08	Physical Medicine and Rehabilitation Physicians	3.421664	0.575552	0.336376	14
+53-4041.00	Subway and Streetcar Operators	3.421816	0.594809	0.237257	12
+27-3031.00	Public Relations Specialists	3.421848	0.688796	0.37611	16
+15-1111.00	Computer and Information Research Scientists	3.422209	0.59648	0.231147	14
+17-2031.00	Biomedical Engineers	3.422268	0.649825	0.257893	17
+39-5011.00	Barbers	3.422285	0.64597	0.291859	19
+29-1063.00	Internists, General	3.422315	0.609111	0.328999	19
+31-1014.00	Nursing Assistants	3.422359	0.659711	0.374762	28
+15-1133.00	Software Developers, Systems Software	3.422585	0.585437	0.264982	18
+49-9094.00	Locksmiths and Safe Repairers	3.422643	0.61693	0.225949	11
+31-9095.00	Pharmacy Aides	3.422955	0.586724	0.298952	13
+29-9091.00	Athletic Trainers	3.423004	0.551636	0.167838	19
+17-3029.04	Electronics Engineering Technologists	3.423298	0.626943	0.26722	19
+47-2041.00	Carpet Installers	3.423469	0.386177	0.174529	16
+17-2171.00	Petroleum Engineers	3.423477	0.573627	0.25945	23
+25-1113.00	Social Work Teachers, Postsecondary	3.423492	0.662847	0.37396	23
+51-7011.00	Cabinetmakers and Bench Carpenters	3.423636	0.63863	0.305055	18
+17-2199.08	Robotics Engineers	3.423978	0.610843	0.257907	22
+15-1199.08	Business Intelligence Analysts	3.424192	0.635524	0.35282	15
+37-2021.00	Pest Control Workers	3.424209	0.635192	0.219319	13
+25-1066.00	Psychology Teachers, Postsecondary	3.424255	0.654564	0.364241	26
+17-1011.00	Architects, Except Landscape and Naval	3.424611	0.671584	0.281097	24
+33-3021.05	Immigration and Customs Inspectors	3.424653	0.628188	0.383071	8
+19-4051.01	Nuclear Equipment Operation Technicians	3.425972	0.556556	0.24136	17
+25-1067.00	Sociology Teachers, Postsecondary	3.426001	0.658634	0.368883	23
+29-2061.00	Licensed Practical and Licensed Vocational Nurses	3.426269	0.60228	0.289539	21
+33-3052.00	Transit and Railroad Police	3.426281	0.647647	0.305232	14
+29-1161.00	Nurse Midwives	3.426712	0.561534	0.275198	20
+51-9194.00	Etchers and Engravers	3.427079	0.609457	0.249512	30
+53-5021.01	Ship and Boat Captains	3.42773	0.601545	0.29191	23
+11-3121.00	Human Resources Managers	3.428105	0.624047	0.372363	25
+29-1141.00	Registered Nurses	3.42818	0.556488	0.257338	26
+35-1012.00	First-Line Supervisors of Food Preparation and Serving Workers	3.42827	0.626839	0.292725	25
+19-1023.00	Zoologists and Wildlife Biologists	3.428917	0.636804	0.200561	11
+49-9011.00	Mechanical Door Repairers	3.430968	0.589512	0.240535	25
+51-7042.00	Woodworking Machine Setters, Operators, and Tenders, Except Sawing	3.432102	0.561114	0.267687	26
+51-4035.00	Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic	3.433129	0.573957	0.268412	15
+29-1024.00	Prosthodontists	3.433187	0.481994	0.204258	10
+25-1072.00	Nursing Instructors and Teachers, Postsecondary	3.433235	0.675624	0.359573	27
+51-8093.00	Petroleum Pump System Operators, Refinery Operators, and Gaugers	3.433246	0.562794	0.27749	21
+51-4061.00	Model Makers, Metal and Plastic	3.434191	0.689861	0.36102	16
+27-1012.00	Craft Artists	3.43458	0.661665	0.375341	14
+53-3022.00	Bus Drivers, School or Special Client	3.435129	0.562798	0.222533	13
+29-1141.03	Critical Care Nurses	3.435306	0.598475	0.28724	24
+51-3093.00	Food Cooking Machine Operators and Tenders	3.435587	0.504819	0.187364	17
+51-9111.00	Packaging and Filling Machine Operators and Tenders	3.435915	0.55187	0.223345	19
+19-1021.00	Biochemists and Biophysicists	3.436656	0.53021	0.216505	21
+47-5061.00	Roof Bolters, Mining	3.436946	0.553561	0.219693	14
+11-1011.03	Chief Sustainability Officers	3.437007	0.588819	0.300625	16
+51-8099.04	Hydroelectric Plant Technicians	3.43701	0.637916	0.236905	21
+29-1181.00	Audiologists	3.437576	0.552762	0.289962	22
+51-9195.03	Stone Cutters and Carvers, Manufacturing	3.437597	0.560061	0.215488	15
+13-1199.03	Customs Brokers	3.438118	0.586975	0.275168	22
+17-2121.01	Marine Engineers	3.438728	0.636343	0.317459	22
+25-4021.00	Librarians	3.438854	0.663072	0.322856	34
+39-1012.00	Slot Supervisors	3.439152	0.552429	0.258968	14
+13-1031.02	Insurance Adjusters, Examiners, and Investigators	3.439171	0.516865	0.190295	13
+17-2151.00	Mining and Geological Engineers, Including Mining Safety Engineers	3.439534	0.564612	0.268474	17
+45-3011.00	Fishers and Related Fishing Workers	3.439786	0.640711	0.337224	28
+51-4031.00	Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic	3.440013	0.561843	0.247075	32
+17-3021.00	Aerospace Engineering and Operations Technicians	3.440029	0.568157	0.19253	10
+33-9091.00	Crossing Guards	3.440521	0.576002	0.281774	9
+53-2012.00	Commercial Pilots	3.440888	0.597144	0.25485	26
+53-2011.00	Airline Pilots, Copilots, and Flight Engineers	3.44162	0.588861	0.241711	26
+11-9021.00	Construction Managers	3.441873	0.617307	0.290427	24
+51-9021.00	Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders	3.442104	0.565945	0.311934	21
+17-3029.12	Nanotechnology Engineering Technicians	3.442374	0.627614	0.313166	19
+11-9199.07	Security Managers	3.44246	0.575073	0.309085	27
+29-1021.00	Dentists, General	3.442605	0.580079	0.309235	20
+53-7032.00	Excavating and Loading Machine and Dragline Operators	3.442824	0.55351	0.22369	15
+31-9093.00	Medical Equipment Preparers	3.442845	0.561141	0.30471	14
+19-4011.01	Agricultural Technicians	3.443298	0.59785	0.273859	24
+19-2041.03	Industrial Ecologists	3.443338	0.671615	0.31116	35
+51-4192.00	Layout Workers, Metal and Plastic	3.443649	0.758853	0.367077	14
+51-2023.00	Electromechanical Equipment Assemblers	3.443742	0.631962	0.32719	13
+53-6021.00	Parking Lot Attendants	3.44388	0.636337	0.269183	16
+47-2221.00	Structural Iron and Steel Workers	3.444881	0.536664	0.269379	19
+25-1052.00	Chemistry Teachers, Postsecondary	3.445363	0.659383	0.359455	26
+33-3021.02	Police Identification and Records Officers	3.445373	0.570805	0.343539	14
+35-3022.01	Baristas	3.445827	0.643706	0.248359	17
+23-1012.00	Judicial Law Clerks	3.446044	0.516524	0.235299	17
+33-3021.06	Intelligence Analysts	3.446413	0.60257	0.315301	17
+15-1199.02	Computer Systems Engineers/Architects	3.446926	0.617694	0.240884	28
+29-1069.04	Neurologists	3.447063	0.575417	0.285646	24
+35-3031.00	Waiters and Waitresses	3.447064	0.702747	0.224547	25
+29-2099.07	Surgical Assistants	3.447562	0.672867	0.36319	26
+25-9041.00	Teacher Assistants	3.447684	0.709541	0.383433	29
+51-8013.00	Power Plant Operators	3.447744	0.656369	0.195497	23
+43-5053.00	Postal Service Mail Sorters, Processors, and Processing Machine Operators	3.447852	0.572776	0.221323	17
+51-6061.00	Textile Bleaching and Dyeing Machine Operators and Tenders	3.448005	0.602993	0.281799	23
+47-3011.00	Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters	3.448518	0.485769	0.248539	13
+33-1021.01	Municipal Fire Fighting and Prevention Supervisors	3.449664	0.623052	0.349705	27
+27-3043.05	Poets, Lyricists and Creative Writers	3.450254	0.557605	0.23403	16
+29-1069.03	Hospitalists	3.450266	0.560364	0.337973	13
+51-9041.00	Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders	3.450303	0.532644	0.233005	26
+51-5113.00	Print Binding and Finishing Workers	3.450364	0.566166	0.173918	26
+29-2051.00	Dietetic Technicians	3.450653	0.518173	0.199249	10
+17-2131.00	Materials Engineers	3.450846	0.644104	0.279322	17
+35-3021.00	Combined Food Preparation and Serving Workers, Including Fast Food	3.450854	0.5926	0.295427	20
+51-9051.00	Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders	3.450916	0.553278	0.240923	18
+17-2051.01	Transportation Engineers	3.451996	0.696042	0.273062	25
+15-1199.04	Geospatial Information Scientists and Technologists	3.452586	0.576108	0.209996	24
+25-3011.00	Adult Basic and Secondary Education and Literacy Teachers and Instructors	3.452753	0.610505	0.253852	38
+17-3011.02	Civil Drafters	3.45306	0.574294	0.196262	15
+19-3032.00	Industrial-Organizational Psychologists	3.453189	0.651245	0.335744	22
+11-9199.11	Brownfield Redevelopment Specialists and Site Managers	3.453233	0.661249	0.336329	20
+49-3091.00	Bicycle Repairers	3.454175	0.57606	0.27447	16
+51-2021.00	Coil Winders, Tapers, and Finishers	3.454487	0.54637	0.16052	11
+29-2011.01	Cytogenetic Technologists	3.45492	0.625743	0.292151	30
+11-3051.03	Biofuels Production Managers	3.455308	0.675654	0.356392	14
+51-9196.00	Paper Goods Machine Setters, Operators, and Tenders	3.456197	0.551446	0.201717	14
+51-9198.00	Helpers--Production Workers	3.456205	0.59316	0.327506	27
+43-9111.01	Bioinformatics Technicians	3.456283	0.594167	0.219707	16
+17-1022.00	Surveyors	3.456287	0.63589	0.322346	23
+33-9099.02	Retail Loss Prevention Specialists	3.456537	0.640805	0.33399	21
+15-1199.09	Information Technology Project Managers	3.456675	0.644194	0.230716	19
+53-5021.03	Pilots, Ship	3.458012	0.671293	0.315156	17
+29-1066.00	Psychiatrists	3.458028	0.510121	0.17486	11
+11-9041.00	Architectural and Engineering Managers	3.458049	0.682422	0.245834	21
+25-3021.00	Self-Enrichment Education Teachers	3.458119	0.638389	0.31763	30
+51-4121.07	Solderers and Brazers	3.458144	0.643237	0.341006	24
+25-2011.00	Preschool Teachers, Except Special Education	3.458337	0.636995	0.271449	34
+49-9051.00	Electrical Power-Line Installers and Repairers	3.45837	0.659712	0.287842	23
+25-2012.00	Kindergarten Teachers, Except Special Education	3.458574	0.595604	0.275364	36
+17-3023.03	Electrical Engineering Technicians	3.458955	0.571932	0.256509	24
+51-9012.00	Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders	3.459233	0.5914	0.279817	20
+19-4092.00	Forensic Science Technicians	3.459278	0.515628	0.263079	17
+11-9121.01	Clinical Research Coordinators	3.459398	0.640449	0.333662	29
+53-5011.00	Sailors and Marine Oilers	3.459535	0.584116	0.191667	26
+15-2021.00	Mathematicians	3.459645	0.541725	0.192249	10
+49-3041.00	Farm Equipment Mechanics and Service Technicians	3.459911	0.507457	0.270969	13
+17-3023.01	Electronics Engineering Technicians	3.460182	0.588171	0.34154	18
+51-4012.00	Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic	3.460338	0.537015	0.186266	15
+49-9093.00	Fabric Menders, Except Garment	3.460613	0.320338	0.046833	12
+33-1012.00	First-Line Supervisors of Police and Detectives	3.460648	0.607645	0.320587	19
+53-3033.00	Light Truck or Delivery Services Drivers	3.461127	0.628258	0.282662	12
+47-4031.00	Fence Erectors	3.461309	0.555144	0.279294	20
+29-2011.03	Histotechnologists and Histologic Technicians	3.461495	0.554615	0.311837	14
+41-3031.02	Sales Agents, Financial Services	3.46156	0.661621	0.412973	7
+49-2093.00	Electrical and Electronics Installers and Repairers, Transportation Equipment	3.461898	0.507354	0.181935	15
+29-1069.11	Sports Medicine Physicians	3.462268	0.558148	0.32095	24
+51-4072.00	Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic	3.462933	0.57284	0.25968	32
+33-3021.03	Criminal Investigators and Special Agents	3.463066	0.579567	0.29853	21
+19-3011.00	Economists	3.463072	0.65664	0.253149	12
+39-3092.00	Costume Attendants	3.463128	0.603681	0.380087	18
+25-4013.00	Museum Technicians and Conservators	3.464316	0.671958	0.30497	20
+19-1032.00	Foresters	3.464418	0.644877	0.241609	21
+23-2091.00	Court Reporters	3.464928	0.380551	0.0977	6
+43-4051.03	Patient Representatives	3.46515	0.667494	0.367863	12
+33-3012.00	Correctional Officers and Jailers	3.466329	0.582991	0.291462	23
+47-3016.00	Helpers--Roofers	3.466875	0.507507	0.161343	18
+23-2011.00	Paralegals and Legal Assistants	3.467391	0.559053	0.332703	9
+27-1011.00	Art Directors	3.467411	0.610198	0.268604	16
+49-9071.00	Maintenance and Repair Workers, General	3.468337	0.509213	0.245582	28
+51-9191.00	Adhesive Bonding Machine Operators and Tenders	3.469389	0.614437	0.241917	15
+47-2061.00	Construction Laborers	3.469622	0.556538	0.257622	32
+49-9097.00	Signal and Track Switch Repairers	3.470235	0.536311	0.285714	13
+19-3094.00	Political Scientists	3.470251	0.678855	0.286254	10
+51-8099.01	Biofuels Processing Technicians	3.470627	0.43481	0.212908	19
+17-3026.00	Industrial Engineering Technicians	3.470821	0.658941	0.353908	17
+45-4011.00	Forest and Conservation Workers	3.470846	0.637246	0.384053	20
+11-9121.00	Natural Sciences Managers	3.471373	0.587831	0.320387	14
+33-2021.01	Fire Inspectors	3.471533	0.63285	0.368718	23
+35-3011.00	Bartenders	3.471595	0.650555	0.243826	20
+47-2111.00	Electricians	3.471609	0.671117	0.314215	21
+23-1011.00	Lawyers	3.471882	0.648241	0.428005	20
+53-7081.00	Refuse and Recyclable Material Collectors	3.472109	0.614812	0.282012	13
+19-3022.00	Survey Researchers	3.472113	0.654799	0.334115	13
+33-3031.00	Fish and Game Wardens	3.472547	0.523631	0.276937	19
+29-2054.00	Respiratory Therapy Technicians	3.47271	0.510138	0.209218	19
+17-2111.01	Industrial Safety and Health Engineers	3.472772	0.53417	0.278749	19
+51-3091.00	Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders	3.472875	0.604798	0.25863	19
+11-1021.00	General and Operations Managers	3.472929	0.507772	0.258805	17
+15-1199.10	Search Marketing Strategists	3.473279	0.618039	0.213705	36
+51-9195.05	Potters, Manufacturing	3.473415	0.611922	0.265742	15
+51-9195.04	Glass Blowers, Molders, Benders, and Finishers	3.473893	0.532574	0.215719	17
+17-3029.03	Electromechanical Engineering Technologists	3.474014	0.548552	0.242042	11
+27-1023.00	Floral Designers	3.474138	0.623765	0.379847	11
+29-2052.00	Pharmacy Technicians	3.474188	0.618425	0.333994	16
+29-2011.00	Medical and Clinical Laboratory Technologists	3.474394	0.526978	0.255556	16
+51-6042.00	Shoe Machine Operators and Tenders	3.47471	0.537826	0.214543	19
+27-4031.00	Camera Operators, Television, Video, and Motion Picture	3.474866	0.703864	0.319283	26
+51-6091.00	Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers	3.475207	0.516786	0.232284	20
+17-3012.02	Electrical Drafters	3.47557	0.608607	0.23021	15
+27-4012.00	Broadcast Technicians	3.475705	0.586465	0.346874	27
+51-4193.00	Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic	3.475866	0.60839	0.273344	38
+29-2012.00	Medical and Clinical Laboratory Technicians	3.476153	0.512566	0.241285	14
+31-9092.00	Medical Assistants	3.476584	0.678532	0.399829	18
+11-9051.00	Food Service Managers	3.476675	0.608925	0.302537	26
+41-1012.00	First-Line Supervisors of Non-Retail Sales Workers	3.477106	0.571377	0.301584	17
+17-2071.00	Electrical Engineers	3.477107	0.662621	0.279358	21
+41-9012.00	Models	3.477448	0.47798	0.303569	13
+51-6051.00	Sewers, Hand	3.477519	0.538702	0.191173	11
+19-2099.01	Remote Sensing Scientists and Technologists	3.477615	0.598193	0.262485	20
+19-3031.01	School Psychologists	3.477758	0.562211	0.278882	15
+29-1151.00	Nurse Anesthetists	3.47799	0.561311	0.283018	24
+45-1011.07	First-Line Supervisors of Agricultural Crop and Horticultural Workers	3.478039	0.701472	0.396555	21
+39-3093.00	Locker Room, Coatroom, and Dressing Room Attendants	3.478666	0.608416	0.333866	18
+35-3022.00	Counter Attendants, Cafeteria, Food Concession, and Coffee Shop	3.479705	0.58549	0.205136	17
+53-1031.00	First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators	3.480159	0.585302	0.279573	21
+49-9021.02	Refrigeration Mechanics and Installers	3.480452	0.653534	0.283775	21
+11-3071.02	Storage and Distribution Managers	3.480772	0.574092	0.24677	30
+51-8021.00	Stationary Engineers and Boiler Operators	3.481668	0.590196	0.287214	22
+13-1022.00	Wholesale and Retail Buyers, Except Farm Products	3.481715	0.69947	0.427079	19
+25-2052.00	Special Education Teachers, Kindergarten and Elementary School	3.482314	0.654048	0.305911	40
+17-2199.05	Mechatronics Engineers	3.482367	0.644288	0.305754	20
+47-5081.00	Helpers--Extraction Workers	3.48256	0.489995	0.163684	14
+11-9161.00	Emergency Management Directors	3.482685	0.592584	0.289423	21
+29-2034.00	Radiologic Technologists	3.482751	0.599922	0.294346	23
+53-6011.00	Bridge and Lock Tenders	3.482867	0.571168	0.198115	20
+39-9011.00	Childcare Workers	3.483131	0.58437	0.273053	22
+13-1081.00	Logisticians	3.483184	0.721573	0.342905	21
+39-9021.00	Personal Care Aides	3.483242	0.509885	0.308692	11
+21-1012.00	Educational, Guidance, School, and Vocational Counselors	3.483515	0.64689	0.353383	32
+19-3051.00	Urban and Regional Planners	3.484167	0.67101	0.359995	15
+19-2042.00	Geoscientists, Except Hydrologists and Geographers	3.484206	0.616038	0.262352	14
+25-2023.00	Career/Technical Education Teachers, Middle School	3.484399	0.599344	0.286001	31
+13-2072.00	Loan Officers	3.484457	0.751542	0.433536	23
+43-9011.00	Computer Operators	3.485843	0.595237	0.236462	14
+19-2041.00	Environmental Scientists and Specialists, Including Health	3.486226	0.670295	0.298971	22
+49-9052.00	Telecommunications Line Installers and Repairers	3.486467	0.678855	0.380349	19
+37-3012.00	Pesticide Handlers, Sprayers, and Applicators, Vegetation	3.487081	0.61614	0.200022	10
+51-6041.00	Shoe and Leather Workers and Repairers	3.487109	0.508608	0.260682	27
+27-4011.00	Audio and Video Equipment Technicians	3.487584	0.672873	0.358084	28
+39-1011.00	Gaming Supervisors	3.487597	0.588835	0.293254	21
+21-1022.00	Healthcare Social Workers	3.487834	0.713268	0.363566	15
+25-2021.00	Elementary School Teachers, Except Special Education	3.488487	0.606462	0.292353	37
+15-1121.00	Computer Systems Analysts	3.488991	0.598646	0.254292	21
+43-4061.00	Eligibility Interviewers, Government Programs	3.489109	0.787348	0.444662	16
+53-4012.00	Locomotive Firers	3.489189	0.621151	0.295404	9
+13-2099.01	Financial Quantitative Analysts	3.490044	0.688665	0.332822	21
+51-4033.00	Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic	3.49006	0.555702	0.286134	18
+51-6052.00	Tailors, Dressmakers, and Custom Sewers	3.490074	0.568019	0.234478	22
+17-3029.05	Industrial Engineering Technologists	3.490429	0.584888	0.293739	18
+47-2231.00	Solar Photovoltaic Installers	3.490882	0.530016	0.294401	26
+47-3013.00	Helpers--Electricians	3.491108	0.585277	0.227634	24
+29-1141.01	Acute Care Nurses	3.491349	0.577057	0.311978	27
+47-5042.00	Mine Cutting and Channeling Machine Operators	3.491384	0.471569	0.158761	20
+41-9031.00	Sales Engineers	3.492121	0.593419	0.230785	22
+13-1041.01	Environmental Compliance Inspectors	3.492592	0.554702	0.207306	21
+51-9123.00	Painting, Coating, and Decorating Workers	3.492776	0.560469	0.189275	13
+23-2093.00	Title Examiners, Abstractors, and Searchers	3.492851	0.455429	0.249207	10
+17-2011.00	Aerospace Engineers	3.49363	0.60849	0.254394	15
+25-2053.00	Special Education Teachers, Middle School	3.493697	0.605401	0.287081	40
+11-3051.04	Biomass Power Plant Managers	3.494127	0.58639	0.314981	17
+25-2054.00	Special Education Teachers, Secondary School	3.494365	0.602325	0.284157	40
+47-2011.00	Boilermakers	3.494722	0.589966	0.347203	17
+11-3051.00	Industrial Production Managers	3.495001	0.525464	0.266363	14
+53-3011.00	Ambulance Drivers and Attendants, Except Emergency Medical Technicians	3.495185	0.520666	0.231615	9
+53-4011.00	Locomotive Engineers	3.495426	0.598095	0.252172	14
+53-2021.00	Air Traffic Controllers	3.495699	0.601472	0.250788	22
+17-3011.01	Architectural Drafters	3.496082	0.572379	0.272628	17
+49-9062.00	Medical Equipment Repairers	3.496706	0.659438	0.293978	19
+51-4121.06	Welders, Cutters, and Welder Fitters	3.496933	0.574319	0.23968	38
+17-2081.01	Water/Wastewater Engineers	3.497087	0.611999	0.296724	27
+51-3011.00	Bakers	3.49734	0.591253	0.233777	17
+25-9021.00	Farm and Home Management Advisors	3.497342	0.79553	0.430203	10
+51-9083.00	Ophthalmic Laboratory Technicians	3.49735	0.558562	0.233973	17
+29-1071.00	Physician Assistants	3.498014	0.507807	0.241911	12
+51-4191.00	Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic	3.498933	0.676282	0.299483	25
+51-4022.00	Forging Machine Setters, Operators, and Tenders, Metal and Plastic	3.499066	0.495923	0.199618	13
+51-4122.00	Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders	3.499193	0.58746	0.27343	28
+29-1126.00	Respiratory Therapists	3.499345	0.59583	0.264345	22
+19-1020.01	Biologists	3.499574	0.582319	0.278843	18
+29-1051.00	Pharmacists	3.499691	0.60865	0.307848	16
+11-1011.00	Chief Executives	3.49985	0.596449	0.290799	25
+11-9013.01	Nursery and Greenhouse Managers	3.499923	0.563414	0.249574	19
+51-2041.00	Structural Metal Fabricators and Fitters	3.500006	0.584712	0.27801	23
+21-1013.00	Marriage and Family Therapists	3.500022	0.633952	0.342369	15
+43-5081.02	Marking Clerks	3.500143	0.409789	0.206579	9
+51-3021.00	Butchers and Meat Cutters	3.500169	0.582262	0.335411	11
+17-3029.01	Non-Destructive Testing Specialists	3.500519	0.642437	0.259318	16
+51-3092.00	Food Batchmakers	3.50075	0.525039	0.289134	25
+21-1023.00	Mental Health and Substance Abuse Social Workers	3.500903	0.647202	0.305466	13
+25-2032.00	Career/Technical Education Teachers, Secondary School	3.500914	0.610071	0.267952	33
+19-3041.00	Sociologists	3.50094	0.626642	0.278951	13
+11-9041.01	Biofuels/Biodiesel Technology and Product Development Managers	3.501226	0.544222	0.276024	19
+13-1199.05	Sustainability Specialists	3.501289	0.577634	0.188965	14
+39-1021.00	First-Line Supervisors of Personal Service Workers	3.501396	0.60445	0.287007	17
+53-6051.08	Freight and Cargo Inspectors	3.501418	0.538633	0.286367	20
+29-1124.00	Radiation Therapists	3.501894	0.597897	0.277178	20
+47-5021.00	Earth Drillers, Except Oil and Gas	3.501965	0.53735	0.256846	29
+47-2131.00	Insulation Workers, Floor, Ceiling, and Wall	3.502504	0.370252	0.168077	10
+17-2161.00	Nuclear Engineers	3.502925	0.655084	0.338187	20
+43-4161.00	Human Resources Assistants, Except Payroll and Timekeeping	3.502974	0.778551	0.344207	18
+25-2031.00	Secondary School Teachers, Except Special and Career/Technical Education	3.503613	0.605909	0.297167	32
+49-2096.00	Electronic Equipment Installers and Repairers, Motor Vehicles	3.503654	0.576844	0.308173	12
+45-1011.08	First-Line Supervisors of Animal Husbandry and Animal Care Workers	3.503802	0.721541	0.377001	17
+51-7041.00	Sawing Machine Setters, Operators, and Tenders, Wood	3.503849	0.548437	0.228184	24
+21-1021.00	Child, Family, and School Social Workers	3.504178	0.506941	0.22582	19
+47-4051.00	Highway Maintenance Workers	3.504463	0.530538	0.239967	18
+25-1191.00	Graduate Teaching Assistants	3.504641	0.623778	0.31105	17
+49-2098.00	Security and Fire Alarm Systems Installers	3.50492	0.533999	0.197129	15
+35-9021.00	Dishwashers	3.505151	0.602272	0.14865	12
+21-1014.00	Mental Health Counselors	3.505223	0.643607	0.328858	24
+19-4099.03	Remote Sensing Technicians	3.505582	0.591281	0.253583	15
+13-1023.00	Purchasing Agents, Except Wholesale, Retail, and Farm Products	3.506283	0.648478	0.342925	19
+51-4034.00	Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic	3.506343	0.585724	0.263159	15
+49-2021.01	Radio Mechanics	3.50635	0.501637	0.19547	13
+17-2199.03	Energy Engineers	3.506411	0.652131	0.259374	21
+25-2022.00	Middle School Teachers, Except Special and Career/Technical Education	3.508206	0.608382	0.315147	35
+51-9082.00	Medical Appliance Technicians	3.508389	0.509517	0.207574	14
+13-1151.00	Training and Development Specialists	3.508699	0.570761	0.262518	20
+13-1131.00	Fundraisers	3.509012	0.638739	0.303263	22
+29-2035.00	Magnetic Resonance Imaging Technologists	3.509563	0.604122	0.223145	21
+27-1026.00	Merchandise Displayers and Window Trimmers	3.509919	0.558328	0.308951	25
+51-8011.00	Nuclear Power Reactor Operators	3.510079	0.577024	0.218035	17
+47-2132.00	Insulation Workers, Mechanical	3.510788	0.458369	0.220097	13
+13-2099.02	Risk Management Specialists	3.511568	0.601581	0.261428	20
+43-3011.00	Bill and Account Collectors	3.511816	0.544662	0.285279	14
+29-1131.00	Veterinarians	3.511883	0.507955	0.193388	17
+51-4081.00	Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic	3.512023	0.529136	0.234827	20
+33-9093.00	Transportation Security Screeners	3.512481	0.546891	0.293051	22
+51-9071.07	Precious Metal Workers	3.512533	0.592164	0.285226	31
+51-5112.00	Printing Press Operators	3.51383	0.555545	0.255334	22
+21-1011.00	Substance Abuse and Behavioral Disorder Counselors	3.514977	0.60731	0.307712	22
+25-2059.01	Adapted Physical Education Specialists	3.515435	0.672685	0.33073	18
+37-1011.00	First-Line Supervisors of Housekeeping and Janitorial Workers	3.51692	0.67157	0.282078	23
+27-3091.00	Interpreters and Translators	3.517103	0.528798	0.163241	16
+51-2031.00	Engine and Other Machine Assemblers	3.51729	0.586577	0.329782	12
+25-9031.01	Instructional Designers and Technologists	3.517571	0.743388	0.410924	23
+39-2021.00	Nonfarm Animal Caretakers	3.517686	0.593982	0.274653	21
+49-9021.01	Heating and Air Conditioning Mechanics and Installers	3.517841	0.581914	0.237663	25
+11-9199.10	Wind Energy Project Managers	3.517956	0.666827	0.318115	15
+27-1013.00	Fine Artists, Including Painters, Sculptors, and Illustrators	3.51819	0.637598	0.275266	30
+19-4021.00	Biological Technicians	3.518483	0.618002	0.27631	14
+43-9081.00	Proofreaders and Copy Markers	3.51898	0.655883	0.317371	11
+11-9111.00	Medical and Health Services Managers	3.519079	0.579981	0.324106	18
+17-2061.00	Computer Hardware Engineers	3.520065	0.568653	0.255914	18
+37-1012.00	First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers	3.520088	0.669497	0.294891	26
+29-2032.00	Diagnostic Medical Sonographers	3.522036	0.519933	0.270334	19
+19-4061.01	City and Regional Planning Aides	3.522212	0.532993	0.274164	9
+27-3043.04	Copy Writers	3.522566	0.565182	0.236536	12
+51-4041.00	Machinists	3.523286	0.633485	0.310959	27
+11-2031.00	Public Relations and Fundraising Managers	3.523438	0.558507	0.284825	18
+53-1021.00	First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand	3.523508	0.574696	0.249091	20
+19-4091.00	Environmental Science and Protection Technicians, Including Health	3.523513	0.601853	0.291835	22
+29-2055.00	Surgical Technologists	3.523608	0.486744	0.187209	15
+19-4031.00	Chemical Technicians	3.52384	0.635381	0.301889	13
+49-2091.00	Avionics Technicians	3.524184	0.62239	0.235015	13
+15-1131.00	Computer Programmers	3.525156	0.505195	0.230934	15
+11-2021.00	Marketing Managers	3.525315	0.579512	0.236418	20
+43-4151.00	Order Clerks	3.525486	0.578708	0.211261	19
+47-2211.00	Sheet Metal Workers	3.527316	0.617114	0.301727	24
+47-5051.00	Rock Splitters, Quarry	3.527987	0.457484	0.216378	7
+43-5041.00	Meter Readers, Utilities	3.528005	0.633655	0.334261	10
+19-3011.01	Environmental Economists	3.528015	0.641428	0.356587	18
+31-9096.00	Veterinary Assistants and Laboratory Animal Caretakers	3.528142	0.564819	0.271876	26
+13-1074.00	Farm Labor Contractors	3.528164	0.789544	0.390844	7
+19-2043.00	Hydrologists	3.528186	0.563102	0.236706	23
+19-3099.01	Transportation Planners	3.52821	0.646893	0.327213	19
+15-1199.11	Video Game Designers	3.529522	0.663026	0.301571	24
+43-4031.03	License Clerks	3.529629	0.74175	0.331498	19
+27-2012.02	Directors- Stage, Motion Pictures, Television, and Radio	3.529723	0.709921	0.37465	25
+51-4032.00	Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic	3.529951	0.588321	0.240479	17
+51-9071.01	Jewelers	3.529955	0.610899	0.325301	38
+11-9151.00	Social and Community Service Managers	3.530612	0.662858	0.398765	16
+13-1081.02	Logistics Analysts	3.530748	0.601777	0.222565	30
+15-1143.01	Telecommunications Engineering Specialists	3.531091	0.60787	0.239607	25
+51-7032.00	Patternmakers, Wood	3.531549	0.642105	0.344004	19
+49-2095.00	Electrical and Electronics Repairers, Powerhouse, Substation, and Relay	3.531842	0.568509	0.209049	16
+51-9195.07	Molding and Casting Workers	3.532202	0.560096	0.242453	28
+29-2099.01	Neurodiagnostic Technologists	3.532326	0.550885	0.185177	15
+43-9111.00	Statistical Assistants	3.532674	0.787058	0.3834	13
+11-3031.01	Treasurers and Controllers	3.53278	0.58767	0.252503	21
+13-1199.06	Online Merchants	3.533416	0.679793	0.395683	34
+29-2031.00	Cardiovascular Technologists and Technicians	3.533895	0.506956	0.222432	25
+29-2092.00	Hearing Aid Specialists	3.533971	0.514424	0.255927	10
+51-8012.00	Power Distributors and Dispatchers	3.53411	0.624714	0.301319	14
+19-3031.02	Clinical Psychologists	3.53414	0.668375	0.36327	20
+11-9033.00	Education Administrators, Postsecondary	3.534578	0.59557	0.313082	26
+29-2056.00	Veterinary Technologists and Technicians	3.534712	0.587089	0.233205	30
+51-9022.00	Grinding and Polishing Workers, Hand	3.535814	0.576285	0.264194	20
+41-3011.00	Advertising Sales Agents	3.536015	0.470492	0.201794	16
+17-2141.01	Fuel Cell Engineers	3.536093	0.668778	0.328894	26
+15-2011.00	Actuaries	3.536325	0.597202	0.225682	12
+11-9071.00	Gaming Managers	3.536536	0.599009	0.331846	17
+17-1021.00	Cartographers and Photogrammetrists	3.536883	0.66313	0.279767	14
+27-2012.01	Producers	3.537045	0.632377	0.276348	23
+39-9032.00	Recreation Workers	3.537359	0.595739	0.270684	22
+51-6063.00	Textile Knitting and Weaving Machine Setters, Operators, and Tenders	3.538187	0.558488	0.333123	20
+17-2199.07	Photonics Engineers	3.538485	0.534959	0.174742	21
+43-4131.00	Loan Interviewers and Clerks	3.539507	0.660887	0.315717	17
+29-1069.12	Urologists	3.539511	0.659101	0.452803	14
+21-1093.00	Social and Human Service Assistants	3.539648	0.620473	0.337698	15
+35-9011.00	Dining Room and Cafeteria Attendants and Bartender Helpers	3.539669	0.531608	0.208443	21
+53-3031.00	Driver/Sales Workers	3.541213	0.609016	0.323595	11
+39-3011.00	Gaming Dealers	3.54136	0.526076	0.299672	18
+51-9141.00	Semiconductor Processors	3.541568	0.539917	0.26149	22
+43-5081.01	Stock Clerks, Sales Floor	3.541826	0.573817	0.286296	11
+11-3131.00	Training and Development Managers	3.542361	0.516948	0.192336	11
+13-2081.00	Tax Examiners and Collectors, and Revenue Agents	3.54241	0.59871	0.314209	26
+51-2011.00	Aircraft Structure, Surfaces, Rigging, and Systems Assemblers	3.543562	0.620589	0.252196	29
+15-1122.00	Information Security Analysts	3.543814	0.550665	0.265381	12
+53-2031.00	Flight Attendants	3.544405	0.596901	0.263629	23
+51-8091.00	Chemical Plant and System Operators	3.544994	0.613698	0.327136	19
+17-2111.02	Fire-Prevention and Protection Engineers	3.545359	0.681079	0.391662	9
+11-9199.02	Compliance Managers	3.545431	0.573308	0.251424	21
+11-9039.02	Fitness and Wellness Coordinators	3.545675	0.56469	0.270146	20
+13-1075.00	Labor Relations Specialists	3.546221	0.589479	0.296768	28
+33-9011.00	Animal Control Workers	3.546274	0.465005	0.228276	15
+17-3027.01	Automotive Engineering Technicians	3.54671	0.608004	0.293196	18
+51-4011.00	Computer-Controlled Machine Tool Operators, Metal and Plastic	3.547247	0.563495	0.236783	27
+51-9061.00	Inspectors, Testers, Sorters, Samplers, and Weighers	3.547436	0.599527	0.295111	26
+29-1069.01	Allergists and Immunologists	3.547881	0.568109	0.328306	15
+17-2141.02	Automotive Engineers	3.547954	0.555077	0.25637	25
+11-3021.00	Computer and Information Systems Managers	3.54796	0.531341	0.263554	16
+13-2099.04	Fraud Examiners, Investigators and Analysts	3.548128	0.595872	0.182377	22
+11-3031.02	Financial Managers, Branch or Department	3.549063	0.582183	0.230078	21
+29-2099.06	Radiologic Technicians	3.549194	0.551569	0.237349	23
+17-3012.01	Electronic Drafters	3.549298	0.765814	0.360875	12
+15-2041.01	Biostatisticians	3.550316	0.645551	0.26508	22
+13-1041.02	Licensing Examiners and Inspectors	3.550332	0.639516	0.392107	11
+49-1011.00	First-Line Supervisors of Mechanics, Installers, and Repairers	3.550775	0.659981	0.331365	20
+17-2141.00	Mechanical Engineers	3.551055	0.604357	0.272332	27
+29-2011.02	Cytotechnologists	3.551168	0.632189	0.396426	14
+15-1134.00	Web Developers	3.551237	0.581435	0.206232	37
+51-4051.00	Metal-Refining Furnace Operators and Tenders	3.551458	0.546016	0.281917	15
+51-6062.00	Textile Cutting Machine Setters, Operators, and Tenders	3.551468	0.529545	0.288914	18
+15-2031.00	Operations Research Analysts	3.551544	0.576448	0.164342	16
+17-2021.00	Agricultural Engineers	3.551652	0.615646	0.345566	14
+27-1024.00	Graphic Designers	3.551719	0.567808	0.251438	16
+51-9011.00	Chemical Equipment Operators and Tenders	3.551761	0.612633	0.319953	22
+39-1021.01	Spa Managers	3.552908	0.610721	0.290554	20
+17-2199.06	Microsystems Engineers	3.552913	0.698291	0.372847	25
+41-9022.00	Real Estate Sales Agents	3.553666	0.530362	0.187257	29
+17-3029.11	Nanotechnology Engineering Technologists	3.55402	0.619054	0.243667	17
+17-3029.08	Photonics Technicians	3.555063	0.607269	0.28891	29
+43-4021.00	Correspondence Clerks	3.556281	0.704038	0.270807	21
+43-5011.00	Cargo and Freight Agents	3.55651	0.656157	0.279139	22
+11-3071.01	Transportation Managers	3.557177	0.652479	0.364217	27
+29-1171.00	Nurse Practitioners	3.557373	0.612281	0.354738	26
+19-1022.00	Microbiologists	3.557584	0.566632	0.203753	14
+17-3031.02	Mapping Technicians	3.557843	0.67956	0.276991	23
+15-2041.00	Statisticians	3.559236	0.56195	0.224071	18
+39-3012.00	Gaming and Sports Book Writers and Runners	3.559498	0.565901	0.329263	21
+19-1029.01	Bioinformatics Scientists	3.559624	0.550284	0.216624	20
+19-4011.02	Food Science Technicians	3.559675	0.595435	0.291919	14
+43-3061.00	Procurement Clerks	3.559896	0.558631	0.280689	18
+17-3029.07	Mechanical Engineering Technologists	3.561182	0.508763	0.226672	18
+15-1141.00	Database Administrators	3.561398	0.563312	0.261527	17
+51-4052.00	Pourers and Casters, Metal	3.561499	0.524414	0.240647	15
+19-4041.02	Geological Sample Test Technicians	3.561623	0.557318	0.22598	16
+27-3042.00	Technical Writers	3.561725	0.538936	0.158576	14
+11-9032.00	Education Administrators, Elementary and Secondary School	3.562166	0.538622	0.239635	28
+41-3031.03	Securities and Commodities Traders	3.562178	0.507223	0.191448	20
+27-2041.04	Music Composers and Arrangers	3.562181	0.381125	0.098613	22
+51-9031.00	Cutters and Trimmers, Hand	3.563083	0.545309	0.222297	18
+13-2051.00	Financial Analysts	3.564955	0.603714	0.318541	18
+33-9032.00	Security Guards	3.565287	0.581509	0.366116	12
+17-2072.01	Radio Frequency Identification Device Specialists	3.566074	0.566978	0.277252	21
+19-4099.01	Quality Control Analysts	3.566321	0.627292	0.370334	18
+25-1194.00	Vocational Education Teachers, Postsecondary	3.567191	0.665843	0.411667	20
+19-2032.00	Materials Scientists	3.5674	0.619841	0.328247	11
+43-5081.03	Stock Clerks- Stockroom, Warehouse, or Storage Yard	3.568012	0.695068	0.33724	19
+39-9041.00	Residential Advisors	3.568138	0.6632	0.368579	25
+41-9021.00	Real Estate Brokers	3.568308	0.457895	0.066578	15
+27-2012.04	Talent Directors	3.569801	0.622234	0.205494	12
+27-3022.00	Reporters and Correspondents	3.570009	0.662892	0.332593	24
+17-2199.02	Validation Engineers	3.571767	0.675438	0.321577	20
+51-7031.00	Model Makers, Wood	3.572942	0.641987	0.34344	14
+43-5061.00	Production, Planning, and Expediting Clerks	3.573117	0.698638	0.282818	17
+17-2199.11	Solar Energy Systems Engineers	3.57313	0.637109	0.260643	13
+51-6064.00	Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders	3.573213	0.614037	0.332822	24
+43-5031.00	Police, Fire, and Ambulance Dispatchers	3.573836	0.639614	0.254221	16
+41-2031.00	Retail Salespersons	3.574149	0.485819	0.226111	21
+17-2112.01	Human Factors Engineers and Ergonomists	3.57438	0.602746	0.335973	25
+41-4011.00	Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products	3.575272	0.571795	0.249629	34
+43-1011.00	First-Line Supervisors of Office and Administrative Support Workers	3.575837	0.630635	0.32117	27
+51-6031.00	Sewing Machine Operators	3.576306	0.52074	0.234023	26
+51-9081.00	Dental Laboratory Technicians	3.576961	0.477758	0.196054	15
+43-3051.00	Payroll and Timekeeping Clerks	3.577367	0.765584	0.450626	21
+17-3027.00	Mechanical Engineering Technicians	3.57768	0.634284	0.30434	17
+43-4081.00	Hotel, Motel, and Resort Desk Clerks	3.577978	0.555258	0.295051	19
+27-3041.00	Editors	3.578346	0.523494	0.179386	20
+15-1152.00	Computer Network Support Specialists	3.578487	0.535131	0.211578	26
+29-2057.00	Ophthalmic Medical Technicians	3.579473	0.516488	0.294823	19
+47-2171.00	Reinforcing Iron and Rebar Workers	3.580353	0.490152	0.291188	7
+11-9013.03	Aquacultural Managers	3.581647	0.545958	0.24164	15
+13-2021.01	Assessors	3.58175	0.653105	0.34476	19
+43-9051.00	Mail Clerks and Mail Machine Operators, Except Postal Service	3.582598	0.612998	0.297746	29
+45-2091.00	Agricultural Equipment Operators	3.582803	0.627644	0.275576	15
+27-2012.05	Technical Directors/Managers	3.583315	0.638422	0.269075	14
+15-2041.02	Clinical Data Managers	3.583455	0.588887	0.294891	20
+11-9199.01	Regulatory Affairs Managers	3.583609	0.666574	0.406055	23
+11-9199.04	Supply Chain Managers	3.584005	0.591551	0.241489	30
+13-2011.01	Accountants	3.584172	0.618091	0.307142	15
+13-2071.01	Loan Counselors	3.584544	0.633484	0.340507	27
+29-1069.07	Pathologists	3.584797	0.618257	0.333544	17
+31-1015.00	Orderlies	3.586188	0.530608	0.258754	21
+51-9192.00	Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders	3.586522	0.618807	0.345967	10
+13-2071.00	Credit Counselors	3.589149	0.686468	0.360534	22
+43-6013.00	Medical Secretaries	3.59003	0.613903	0.292495	15
+13-2041.00	Credit Analysts	3.590337	0.581149	0.339561	10
+41-2012.00	Gaming Change Persons and Booth Cashiers	3.59102	0.519388	0.28939	9
+27-4021.00	Photographers	3.592736	0.661594	0.306229	27
+15-1142.00	Network and Computer Systems Administrators	3.593187	0.53469	0.183323	20
+39-9011.01	Nannies	3.59364	0.593938	0.354387	18
+51-9151.00	Photographic Process Workers and Processing Machine Operators	3.593835	0.541903	0.240077	30
+41-3031.01	Sales Agents, Securities and Commodities	3.594692	0.50684	0.226697	18
+13-1081.01	Logistics Engineers	3.594816	0.565048	0.238509	29
+13-2053.00	Insurance Underwriters	3.596308	0.610163	0.218511	7
+43-4051.00	Customer Service Representatives	3.596983	0.557646	0.222439	14
+11-2022.00	Sales Managers	3.597477	0.615226	0.313645	17
+17-2199.09	Nanosystems Engineers	3.598147	0.603946	0.210201	25
+21-1091.00	Health Educators	3.598305	0.748715	0.423502	15
+27-2012.03	Program Directors	3.598999	0.573643	0.276993	23
+15-1199.05	Geographic Information Systems Technicians	3.600328	0.669468	0.261178	14
+43-9022.00	Word Processors and Typists	3.602544	0.676009	0.283583	19
+15-1199.03	Web Administrators	3.60281	0.602433	0.222549	35
+13-1199.01	Energy Auditors	3.60377	0.607859	0.263732	20
+43-9041.02	Insurance Policy Processing Clerks	3.604624	0.550839	0.247631	15
+25-3099.02	Tutors	3.604661	0.740928	0.445847	18
+17-2112.00	Industrial Engineers	3.604836	0.630045	0.247441	19
+11-2011.00	Advertising and Promotions Managers	3.605171	0.570061	0.235427	24
+11-3051.01	Quality Control Systems Managers	3.605194	0.605435	0.299697	24
+51-8031.00	Water and Wastewater Treatment Plant and System Operators	3.605262	0.432397	0.292912	8
+43-4171.00	Receptionists and Information Clerks	3.607407	0.578723	0.231227	18
+13-1041.03	Equal Opportunity Representatives and Officers	3.608214	0.679163	0.366117	19
+11-9199.03	Investment Fund Managers	3.610507	0.507476	0.202067	17
+51-4111.00	Tool and Die Makers	3.610645	0.710892	0.399126	17
+19-2041.01	Climate Change Analysts	3.610802	0.615866	0.329209	14
+43-9061.00	Office Clerks, General	3.613298	0.573822	0.243428	20
+11-3071.03	Logistics Managers	3.614349	0.556643	0.231005	30
+43-3021.01	Statement Clerks	3.614544	0.554387	0.288842	13
+17-2072.00	Electronics Engineers, Except Computer	3.615323	0.663002	0.281762	22
+41-9011.00	Demonstrators and Product Promoters	3.616624	0.604526	0.333187	23
+13-1161.00	Market Research Analysts and Marketing Specialists	3.616734	0.669057	0.355523	13
+51-5111.00	Prepress Technicians and Workers	3.617623	0.545579	0.243791	23
+19-4041.01	Geophysical Data Technicians	3.618202	0.587037	0.298086	14
+39-7011.00	Tour Guides and Escorts	3.618612	0.684657	0.317588	17
+19-4061.00	Social Science Research Assistants	3.619066	0.681613	0.312639	19
+51-4194.00	Tool Grinders, Filers, and Sharpeners	3.619482	0.54142	0.26196	18
+21-2011.00	Clergy	3.619784	0.624612	0.283704	14
+43-4181.00	Reservation and Transportation Ticket Agents and Travel Clerks	3.62031	0.59809	0.265376	16
+41-4012.00	Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products	3.620671	0.469339	0.159962	19
+43-5081.04	Order Fillers, Wholesale and Retail Sales	3.621115	0.607126	0.247509	7
+29-1041.00	Optometrists	3.621334	0.581651	0.382198	10
+21-2021.00	Directors, Religious Activities and Education	3.622367	0.611458	0.284921	17
+29-1199.05	Orthoptists	3.62441	0.543856	0.220139	16
+41-3021.00	Insurance Sales Agents	3.624592	0.522551	0.190788	16
+15-1199.01	Software Quality Assurance Engineers and Testers	3.625488	0.563487	0.210399	27
+39-4021.00	Funeral Attendants	3.627029	0.586661	0.361158	22
+43-2021.00	Telephone Operators	3.628861	0.609746	0.284627	16
+29-2099.05	Ophthalmic Medical Technologists	3.629061	0.50126	0.302825	27
+27-2041.01	Music Directors	3.6324	0.548679	0.161731	18
+11-9039.01	Distance Learning Coordinators	3.634266	0.646948	0.309222	22
+43-3021.02	Billing, Cost, and Rate Clerks	3.641233	0.615384	0.228429	17
+41-4011.07	Solar Sales Representatives and Assessors	3.646611	0.550186	0.166602	11
+19-3031.03	Counseling Psychologists	3.646723	0.641232	0.388388	11
+21-1094.00	Community Health Workers	3.64746	0.707683	0.397477	27
+43-5052.00	Postal Service Mail Carriers	3.648034	0.61429	0.336637	19
+13-1041.06	Coroners	3.648415	0.478526	0.217396	19
+53-6051.01	Aviation Inspectors	3.649108	0.526296	0.216886	15
+45-2011.00	Agricultural Inspectors	3.650969	0.39493	0.221069	16
+13-1141.00	Compensation, Benefits, and Job Analysis Specialists	3.650979	0.633012	0.380307	23
+41-2022.00	Parts Salespersons	3.652425	0.453265	0.207139	16
+51-4071.00	Foundry Mold and Coremakers	3.652921	0.501397	0.211771	13
+43-4141.00	New Accounts Clerks	3.655521	0.702941	0.445502	14
+43-5111.00	Weighers, Measurers, Checkers, and Samplers, Recordkeeping	3.657748	0.60238	0.317976	18
+41-3041.00	Travel Agents	3.659125	0.559818	0.242449	7
+31-9097.00	Phlebotomists	3.65922	0.569982	0.308269	19
+43-6014.00	Secretaries and Administrative Assistants, Except Legal, Medical, and Executive	3.659388	0.613288	0.277143	30
+27-3021.00	Broadcast News Analysts	3.660022	0.533376	0.243097	8
+43-5051.00	Postal Service Clerks	3.661043	0.704965	0.392841	20
+15-1199.06	Database Architects	3.663115	0.562382	0.212333	18
+43-4031.01	Court Clerks	3.663835	0.585891	0.25809	19
+39-7012.00	Travel Guides	3.666974	0.646443	0.356455	16
+41-2011.00	Cashiers	3.670309	0.465343	0.189622	19
+43-5071.00	Shipping, Receiving, and Traffic Clerks	3.671908	0.705999	0.36231	11
+43-4121.00	Library Assistants, Clerical	3.673884	0.560169	0.249787	24
+43-5032.00	Dispatchers, Except Police, Fire, and Ambulance	3.675544	0.635669	0.267392	13
+41-3099.01	Energy Brokers	3.680649	0.645696	0.307636	12
+47-4041.00	Hazardous Materials Removal Workers	3.680699	0.625432	0.36598	21
+17-2111.03	Product Safety Engineers	3.681146	0.490551	0.231063	9
+41-2021.00	Counter and Rental Clerks	3.68261	0.429257	0.146284	15
+11-9031.00	Education Administrators, Preschool and Childcare Center/Program	3.684179	0.510495	0.208357	17
+51-4062.00	Patternmakers, Metal and Plastic	3.684242	0.609661	0.257768	15
+39-3091.00	Amusement and Recreation Attendants	3.684268	0.573069	0.270107	18
+43-6012.00	Legal Secretaries	3.691275	0.57635	0.225367	13
+51-6092.00	Fabric and Apparel Patternmakers	3.691848	0.562189	0.240338	16
+39-6011.00	Baggage Porters and Bellhops	3.69206	0.614325	0.318758	16
+43-4031.02	Municipal Clerks	3.693154	0.579639	0.188273	17
+13-2021.02	Appraisers, Real Estate	3.696499	0.557103	0.272598	16
+43-6011.00	Executive Secretaries and Executive Administrative Assistants	3.697101	0.548193	0.213143	19
+43-9021.00	Data Entry Keyers	3.697718	0.686014	0.318723	8
+41-9091.00	Door-To-Door Sales Workers, News and Street Vendors, and Related Workers	3.69825	0.53928	0.204379	12
+13-2082.00	Tax Preparers	3.70232	0.601649	0.309083	11
+31-9094.00	Medical Transcriptionists	3.702881	0.416298	0.199074	14
+45-1011.05	First-Line Supervisors of Logging Workers	3.70289	0.595684	0.413151	13
+13-1071.00	Human Resources Specialists	3.703095	0.609742	0.275241	23
+39-4011.00	Embalmers	3.703527	0.465308	0.306679	20
+43-2011.00	Switchboard Operators, Including Answering Service	3.706002	0.586675	0.224983	17
+13-1021.00	Buyers and Purchasing Agents, Farm Products	3.711085	0.60479	0.332244	12
+43-5021.00	Couriers and Messengers	3.712734	0.664403	0.308599	16
+43-9031.00	Desktop Publishers	3.715199	0.58887	0.205048	17
+43-3071.00	Tellers	3.71637	0.574187	0.262111	27
+53-6051.07	Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation	3.717185	0.603542	0.285236	19
+19-3039.01	Neuropsychologists and Clinical Neuropsychologists	3.718359	0.812961	0.576841	18
+43-5011.01	Freight Forwarders	3.719158	0.72967	0.309443	22
+15-1199.12	Document Management Specialists	3.72309	0.581227	0.239594	22
+43-3031.00	Bookkeeping, Accounting, and Auditing Clerks	3.723479	0.605493	0.238857	28
+51-2091.00	Fiberglass Laminators and Fabricators	3.723577	0.509479	0.301534	13
+43-4071.00	File Clerks	3.729087	0.726679	0.356499	17
+43-9041.01	Insurance Claims Clerks	3.737197	0.700965	0.29102	10
+39-3031.00	Ushers, Lobby Attendants, and Ticket Takers	3.737406	0.552496	0.317192	18
+27-1014.00	Multimedia Artists and Animators	3.738221	0.600743	0.357344	12
+43-9071.00	Office Machine Operators, Except Computer	3.740703	0.650279	0.364205	18
+51-9071.06	Gem and Diamond Workers	3.745089	0.562453	0.361683	21
+43-3041.00	Gaming Cage Workers	3.765253	0.6109	0.299142	14
+43-4011.00	Brokerage Clerks	3.779668	0.560633	0.222931	10
+43-4041.01	Credit Authorizers	3.784543	0.549903	0.282421	6
+39-4031.00	Morticians, Undertakers, and Funeral Directors	3.890284	0.608395	0.405151	21
+17-3013.00	Mechanical Drafters	3.897832	0.710094	0.453378	15
+39-6012.00	Concierges	3.901837	0.538166	0.254743	15

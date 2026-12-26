@@ -1,0 +1,7 @@
+reading	points	SML, wage	SML, wage bill	sdSML, wage	sdSML, wage bill
+main result	761	-0.0442	0.1657	0.1886	0.1109
+rank correlation	761	-0.0299	0.1815	0.201	0.1189
+log wage and log wage bill in place of their percentiles	761	-0.0392	0.1736	0.169	0.0983
+weighted by employment	761	-0.0239	0.1219	0.0736	-0.0328
+one point for each O*NET occupation (8 digits)	952	-0.0149	0.1676	0.187	0.116
+spread of the finished task scores as sdSML	761	-0.0442	0.1657	0.1618	0.0301

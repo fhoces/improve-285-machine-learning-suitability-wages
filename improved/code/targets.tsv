@@ -1,0 +1,43 @@
+check	key	printed	decimals	place
+A	occupations_mean	3.47	2	Table 1, p. 45
+A	occupations_sd	0.11	2	Table 1, p. 45
+A	occupations_min	2.78	2	Table 1, p. 45
+A	occupations_p25	3.40	2	Table 1, p. 45
+A	occupations_p75	3.50	2	Table 1, p. 45
+A	occupations_max	3.90	2	Table 1, p. 45
+A	occupations_count	966	0	Table 1, p. 45
+A	tasks_mean	3.47	2	Table 1, p. 45
+A	tasks_sd	0.31	2	Table 1, p. 45
+A	tasks_min	2.38	2	Table 1, p. 45
+A	tasks_p25	3.25	2	Table 1, p. 45
+A	tasks_p75	3.68	2	Table 1, p. 45
+A	tasks_max	4.48	2	Table 1, p. 45
+A	tasks_count	19612	0	Table 1, p. 45
+A	dwas_mean	3.47	2	Table 1, p. 45
+A	dwas_sd	0.32	2	Table 1, p. 45
+A	dwas_min	2.38	2	Table 1, p. 45
+A	dwas_p25	3.25	2	Table 1, p. 45
+A	dwas_p75	3.70	2	Table 1, p. 45
+A	dwas_max	4.48	2	Table 1, p. 45
+A	dwas_count	2069	0	Table 1, p. 45
+B	low1	Massage Therapists|2.78	2	Table 2, p. 46
+B	low2	Animal Scientists|3.09	2	Table 2, p. 46
+B	low3	Archeologists|3.11	2	Table 2, p. 46
+B	low4	Public Address System and Other Announcers|3.13	2	Table 2, p. 46
+B	low5	Plasterers and Stucco Masons|3.14	2	Table 2, p. 46
+B	high1	Concierges|3.9	1	Table 2, p. 46
+B	high2	Mechanical Drafters|3.9	1	Table 2, p. 46
+B	high3	Morticians, Undertakers, and Funeral Directors|3.89	2	Table 2, p. 46
+B	high4	Credit Authorizers|3.78	2	Table 2, p. 46
+B	high5	Brokerage Clerks|3.78	2	Table 2, p. 46
+C	economists	3.46	2	text, p. 45
+C	mean_occupation_sml	3.466	3	text, p. 45
+C	mean_sdsml	0.596	3	text, p. 45
+C	ratio_percent	17.2	1	text, p. 45
+F	count_dwas	2069	0	text, p. 44
+F	count_tasks	18156	0	text, p. 44
+F	count_occupations	964	0	text, p. 44
+MAIN	r_sml_wage	-0.14	2	text, p. 46
+MAIN	r_sml_wagebill	0.10	2	text, p. 46
+G	r_sdsml_wage	0.17	2	text, p. 46
+G	r_sdsml_wagebill	0.002	3	text, p. 46

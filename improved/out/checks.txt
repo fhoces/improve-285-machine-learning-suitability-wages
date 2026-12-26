@@ -1,0 +1,62 @@
+CHECKS WITHOUT THE BLS TABLE (ours, printed, result, place)
+A  occupations_mean                         3.4656                                        3.47                                          passed  [Table 1, p. 45]
+A  occupations_sd                           0.1148                                        0.11                                          passed  [Table 1, p. 45]
+A  occupations_min                          2.7805                                        2.78                                          passed  [Table 1, p. 45]
+A  occupations_p25                          3.3972                                        3.40                                          passed  [Table 1, p. 45]
+A  occupations_p75                          3.5360                                        3.50                                          FAILED  [Table 1, p. 45]
+A  occupations_max                          3.9018                                        3.90                                          passed  [Table 1, p. 45]
+A  occupations_count                        964                                           966                                           FAILED (expected, see log/frozen.txt)  [Table 1, p. 45]
+A  tasks_mean                               3.4670                                        3.47                                          passed  [Table 1, p. 45]
+A  tasks_sd                                 0.3094                                        0.31                                          passed  [Table 1, p. 45]
+A  tasks_min                                2.3750                                        2.38                                          passed  [Table 1, p. 45]
+A  tasks_p25                                3.2500                                        3.25                                          passed  [Table 1, p. 45]
+A  tasks_p75                                3.6750                                        3.68                                          passed  [Table 1, p. 45]
+A  tasks_max                                4.4750                                        4.48                                          passed  [Table 1, p. 45]
+A  tasks_count                              18156                                         19612                                         FAILED (expected, see log/frozen.txt)  [Table 1, p. 45]
+A  dwas_mean                                3.4683                                        3.47                                          passed  [Table 1, p. 45]
+A  dwas_sd                                  0.3210                                        0.32                                          passed  [Table 1, p. 45]
+A  dwas_min                                 2.3750                                        2.38                                          passed  [Table 1, p. 45]
+A  dwas_p25                                 3.2500                                        3.25                                          passed  [Table 1, p. 45]
+A  dwas_p75                                 3.7000                                        3.70                                          passed  [Table 1, p. 45]
+A  dwas_max                                 4.4750                                        4.48                                          passed  [Table 1, p. 45]
+A  dwas_count                               2069                                          2069                                          passed  [Table 1, p. 45]
+B  low1                                     Massage Therapists 2.7805                     Massage Therapists 2.78                       passed  [Table 2, p. 46]
+B  low2                                     Animal Scientists 3.0867                      Animal Scientists 3.09                        passed  [Table 2, p. 46]
+B  low3                                     Archeologists 3.1100                          Archeologists 3.11                            passed  [Table 2, p. 46]
+B  low4                                     Public Address System and Other Announcers 3.1339 Public Address System and Other Announcers 3.13 passed  [Table 2, p. 46]
+B  low5                                     Plasterers and Stucco Masons 3.1430           Plasterers and Stucco Masons 3.14             passed  [Table 2, p. 46]
+B  high1                                    Concierges 3.9018                             Concierges 3.9                                passed  [Table 2, p. 46]
+B  high2                                    Mechanical Drafters 3.8978                    Mechanical Drafters 3.9                       passed  [Table 2, p. 46]
+B  high3                                    Morticians, Undertakers, and Funeral Directors 3.8903 Morticians, Undertakers, and Funeral Directors 3.89 passed  [Table 2, p. 46]
+B  high4                                    Credit Authorizers 3.7845                     Credit Authorizers 3.78                       passed  [Table 2, p. 46]
+B  high5                                    Brokerage Clerks 3.7797                       Brokerage Clerks 3.78                         passed  [Table 2, p. 46]
+C  economists                               3.4631                                        3.46                                          passed  [text, p. 45]
+C  mean_occupation_sml                      3.4656                                        3.466                                         passed  [text, p. 45]
+C  mean_sdsml                               0.5960                                        0.596                                         passed  [text, p. 45]
+C  ratio_percent                            17.1987                                       17.2                                          passed  [text, p. 45]
+F  count_dwas                               2069                                          2069                                          passed  [text, p. 44]
+F  count_tasks                              18156                                         18156                                         passed  [text, p. 44]
+F  count_occupations                        964                                           964                                           passed  [text, p. 44]
+D  task SML percentile 90                   3.8500000000                                  3.85                                          passed  [authors' script, Figure 1]
+D  task SML percentile 75                   3.6750000000                                  3.675                                         passed  [authors' script, Figure 1]
+D  task SML percentile 50                   3.4500000000                                  3.45                                          passed  [authors' script, Figure 1]
+E  occupations with one or more SML tasks   93.7 percent                                  most                                          passed  [text, p. 44]
+E  occupations with only SML tasks          0.0 percent                                   few if any                                    passed  [text, p. 44]
+Sum: 40 passed of 43
+Second version of the within-occupation SD (spread of finished task scores): 0.2796
+
+TESTS THAT MUST FAIL (number of checks lost against the run above)
+T1 questions 22, 23 not reversed               lost 31, e.g. dwas_max, dwas_mean, dwas_min: fails as it must
+T2 mean in place of median                     lost 34, e.g. dwas_max, dwas_mean, dwas_min: fails as it must
+T3 raters who did not understand kept          lost 34, e.g. dwas_max, dwas_mean, dwas_min: fails as it must
+T4 four data items in place of their maximum   lost 28, e.g. dwas_max, dwas_mean, dwas_min: fails as it must
+T5 O*NET 21.3                                  lost  7, e.g. count_occupations, count_tasks, high3: fails as it must
+
+MAIN NUMBER: correlations with the wage and wage bill percentiles
+MAIN r_sml_wage         -0.0442   printed -0.14   FAILED  [text, p. 46]
+MAIN r_sml_wagebill     0.1657   printed 0.10   FAILED  [text, p. 46]
+G    r_sdsml_wage       0.1886   printed 0.17   FAILED  [text, p. 46]
+G    r_sdsml_wagebill   0.1109   printed 0.002   FAILED  [text, p. 46]
+Main number: MISS
+T6 SML shuffled over occupations: 0.0119, 0.0041: fails as it must
+T7 questions 22, 23 not reversed: -0.3585, -0.0651: fails as it must

@@ -1,0 +1,7 @@
+Panel A: red area 210367 pixels printed, 273775 with our 761 occupations; the printed area is that of about 520 occupations
+Panel A: correlation over the red pixels -0.114 printed, -0.032 ours (over our points themselves -0.044)
+Panel B: red area 214092 pixels printed, 272522 with our 761 occupations; the printed area is that of about 540 occupations
+Panel B: correlation over the red pixels 0.096 printed, 0.148 ours (over our points themselves 0.166)
+Occupations with a score of 3.10 to 3.27 or above 3.73: 34 of ours, 18 of them without a dot at their score within 7 percentile points in one panel or both
+Of these, without a dot at their score at any percentile in one panel or both: 11 (19-1041, 19-3093, 27-2021, 29-9011, 47-2021, 47-2022, 47-2043, 47-2072, 53-7031, 53-7033, 53-7041)
+Codes without a dot: 19-1041, 19-3093, 27-2021, 29-9011, 31-2011, 31-2021, 39-3021, 47-2021, 47-2022, 47-2043, 47-2072, 47-4061, 47-4091, 49-3093, 51-3023, 53-7031, 53-7033, 53-7041

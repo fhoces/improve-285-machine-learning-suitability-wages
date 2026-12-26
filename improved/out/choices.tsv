@@ -1,0 +1,22 @@
+choice	taken	place	source
+O*NET release	22.1 (October 2017); 22.0 and 22.2 hold identical files	readme p. 2 names the files, not the release	ours, from counts, before any score
+Raters kept	understanding of 3 or more, both files	readme pp. 1-2	authors
+Rows with the same answer to all of questions 1 to 21	dropped; a row with an undefined variance stays	readme p. 2 and script	authors
+Exact duplicate rows of answers	kept	not discussed	ours, as the script
+Score of an activity	median of the raters, blanks skipped	readme p. 2	authors
+Questions 22 and 23	6 minus the median	readme p. 2	authors
+Questions 15 to 18	replaced by the maximum of their four medians	readme p. 2	authors
+Score of a task	plain mean over its activities	readme p. 2	authors
+Activity without ratings (1 of 2,070 in O*NET)	skipped; no task in the sample depends on it alone	not discussed	ours, as the script
+Tasks kept	those with an importance rating and an activity, also when O*NET recommends to suppress the rating	readme p. 2, script	authors; the suppressed ones ours, as the script
+Task weights	importance as a share of the occupation's sum	readme p. 2 and script	authors
+Within-occupation SD	per item, weighted, then the mean of the twenty variances and the square root	script; the readme's words describe another measure	authors' script
+Printed 0.596	plain mean over the 964 occupations	paper p. 45	ours
+Table 1 statistics	unweighted, SD with n-1, linear percentiles, 18,156 tasks	paper p. 45	ours
+"SML task" in the text of p. 44	a task above the 75th percentile	paper p. 44	ours
+Unit of the correlations	6-digit SOC occupation, plain mean of its O*NET occupations	script	authors
+BLS rows	May 2016, national, cross-industry, detailed, annual median wage a number	script	authors
+Wage bill	employment times annual mean wage; rows without a number left out of this percentile only	script; paper p. 46	authors; the left-out rows ours
+Percentiles	average rank for ties, among the joined occupations	script	authors
+Correlation	Pearson, unweighted	paper p. 46 says "correlation coefficients"	ours
+Job data file of the script	not used: it adds columns that enter no result here	script	ours

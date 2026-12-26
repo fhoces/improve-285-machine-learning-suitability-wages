@@ -1,0 +1,55 @@
+Fri Dec 25 12:23:08 PST 2026
+FROZEN BEFORE ANY RESULT. Study: Brynjolfsson, Mitchell and Rock (2018), AEA Papers and Proceedings 108: 43-47.
+
+WHAT WAS SEEN BEFORE FREEZING
+ The paper, the authors' readme and script, and counts only: rows, DWAs, tasks, occupations, missing values. No median, no SML score, no correlation was computed.
+ Printed targets are known, since they are in the paper. The BLS file has not been seen at all.
+
+MAIN NUMBER (p. 46, text beside Figure 2)
+ r1 = correlation of occupation SML with the percentile of the log median wage, printed -0.14
+ r2 = correlation of occupation SML with the percentile of the wage bill, printed 0.10
+ MATCH RULE: both must round to the two printed digits. (4 percent is not used: the numbers have two digits.)
+ Needs the BLS file below. Until it is here the main number is NOT computed and no level is claimed.
+
+SECOND SET, needs no BLS file (same scores that enter r1 and r2)
+ A. Table 1 (p. 45): mean, SD, minimum, 25th and 75th percentile, maximum, count, for occupations, tasks, DWAs. Each must round to the printed two decimals.
+ B. Table 2 (p. 46): the five lowest and five highest occupations. Same names, same order, scores equal at the printed decimals. Occupations equal at two decimals may swap.
+ C. Text p. 45: economists 3.46; mean SML 3.466; within-occupation SD 0.596; ratio 17.2 percent. Round to the printed digits.
+ D. Thresholds typed in the authors' script for Figure 1: 90th, 75th, 50th percentile of task SML = 3.85, 3.675, 3.45. Equal to 1e-9.
+ E. Text p. 44: most occupations have at least some SML tasks; few if any have only SML tasks. SML task = above the 75th percentile of tasks (our reading). First: more than half of the
+    occupations have one or more. Second: under 1 percent have all.
+ F. Counts: 2,069 DWAs, 18,156 tasks, 964 occupations (p. 44).
+ Expected misses, known from the counts: Table 1 prints 966 occupations and 19,612 tasks; the script's sample gives 964 and 18,156 as the text says. 19,612 is the number of rows of O*NET Task Statements.
+
+INPUTS
+ 1. cf_report_DWAS_input.csv and cf_report_DWAS_physical_input.csv, openICPSR 114436 V1: one row for each rater and activity, so raw answers, not finished scores.
+ 2. O*NET 22.1 (October 2017), text files "Tasks to DWAs", "Task Ratings", "Occupation Data", https://www.onetcenter.org/dl_files/database/db_22_1_text.zip
+    How the release was chosen, before any score: ten releases 20.1 to 22.2 were compared on counts only. Only 22.0, 22.1 and 22.2 give 18,156 tasks and 964 occupations with an importance
+    rating and a DWA, and 19,612 task statements, and only in them does every task text in the authors' file appear word for word. In 22.0, 22.1 and 22.2 the files used are identical (same sha256).
+ 3. BLS Occupational Employment Statistics, May 2016, national table (national_M2016_dl.xlsx in oesm16nat.zip), or all_data_M_2016.xlsx, same estimates. The paper says "BLS 2016", the readme "BLS-OES 2016".
+ Not used: the job data file that the authors' script reads. It only adds columns (description, projected growth, openings, industries) that enter no number here. It is joined with how='left', then
+ duplicates are dropped, so it does not change which occupations stay.
+
+STEPS (from the readme and the script unless marked OURS)
+ 1. Keep answers with understand > 2, in both files.
+ 2. First file: variance over questions 1 to 21 within a row; drop rows with variance exactly 0. A row whose variance is undefined (fewer than two answers) stays. Blank answers are skipped.
+    The column nq5 is not used. No such filter in the second file. Exact duplicate rows stay.
+ 3. Median by DWA and question, blanks skipped. Questions 22, 23: 6 minus the median. qD = maximum of the medians of q15, q16, q17, q18.
+ 4. Twenty items: q1 to q14, qD, q19 to q23. DWA SML = sum of the twenty / 20.
+ 5. Task item = plain mean over the DWAs of the task. One O*NET DWA has no ratings; it is skipped. Task SML = mean of the twenty items.
+ 6. Tasks with an O*NET importance rating (Scale ID = IM), also those that O*NET recommends to suppress. Weight = importance / sum of importance in the O*NET-SOC occupation, over tasks with a DWA.
+    Occupation item = weighted sum. Occupation SML = mean of the twenty items.
+ 7. Within-occupation SD (sdSML), as the SCRIPT does it: for each item the weighted variance over the tasks, mean of the twenty variances, square root. The readme's words ("the standard deviation of
+    the task-level SML scores") would be another number; it is reported as a second version. The printed 0.596 = plain mean of sdSML over the 964 occupations (OURS: the paper does not say).
+ 8. Table 1: SD with n-1; percentiles with linear interpolation; plain, unweighted; tasks = the 18,156 (OURS, as the script's task table).
+ 9. Wages: plain mean of occupation SML over the O*NET-SOC codes that share a 6-digit SOC code (script). sdSML at this level: square root of the plain mean of the squared sdSML (script).
+    Join to BLS rows: national, cross-industry, group "detailed", annual median wage a number (not * or #).
+ 10. Percentile of log median wage and of wage bill (employment x annual mean wage) among the joined occupations, average rank for ties. A row without employment or mean wage as a number is left out of
+    the wage bill only (OURS).
+ 11. Correlation: Pearson, unweighted, one point for each 6-digit occupation (OURS: the paper says only "correlation coefficients"; Figure 2 plots exactly these points).
+ Second numbers after the main ones: sdSML against the same two percentiles, printed 0.17 and 0.002.
+
+TESTS THAT MUST FAIL
+ T1 questions 22, 23 not reversed. T2 mean in place of median. T3 no filter on understanding. T4 q15 to q18 as four items in place of qD. Each must break one or more of the checks A to D.
+ T5 O*NET 21.3 must break the counts in F. T6 (when the BLS file is here) SML shuffled over occupations, fixed seed, must miss r1. T7 (BLS) test T1 must miss r1 or r2.
+
