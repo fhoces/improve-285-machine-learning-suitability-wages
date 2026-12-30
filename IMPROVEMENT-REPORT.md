@@ -5,8 +5,8 @@
 | Study | What Can Machines Learn, and What Does It Mean for Occupations and the Economy? |
 | Authors | Erik Brynjolfsson, Tom Mitchell and Daniel Rock, 2018 |
 | Version used | AEA Papers and Proceedings 108, pp. 43-47, https://doi.org/10.1257/pandp.20181019 |
-| Census score before | 4 of 7: a data table that the script reads is not in the package, and the O*NET release is not named |
-| Census score after | 5 of 7: code written by the census project runs from the published answers and public tables, and the main numbers do not come out; mark "our code" |
+| Census score before | 3 of 6: a data table that the script reads is not in the package, and the O*NET release is not named |
+| Census score after | 4 of 6: code written by the census project runs from the published answers and public tables, and the main numbers do not come out; mark "our code" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6 (search, code, checks, report, and a second check by a separate agent), under the census project's improvement protocol |
 | Cost | 3.49 dollars at API list prices: 1.58 for the searches, the code and its checks and 1.91 for the second check and this repository |
